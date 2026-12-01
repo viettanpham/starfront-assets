@@ -67,6 +67,20 @@
         "similarTo": [
           "rhea-portrait-command.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ebad39f3187090b07f4ea7796e1b74c97d79f1e8eb416ff73a2d79373e603872"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b9fe3e6f91c3a24dde86406870fe3b8b67a1a0f594a6af49ca44aefcb03f584a"
+        }
       }
     },
     {
@@ -128,6 +142,20 @@
           "setting": "Trong hangar chiến cơ lớn, phi cơ trắng đen tím trên giàn bảo trì, nhiều kỹ thuật viên trưởng thành, sàn kim loại, mái kính và màn hình phát sáng; nắng ngày phối ánh tím lạnh."
         },
         "similarTo": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-command-perspective-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "04a759149b69fdfdb06d8dbaa981182e73fe2d0b08d1e2d83b4ce4b94a4acc91"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-command-perspective-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6832516cd33d2a52e4b3cc97e4a1d62e392e3bc1be7ac3ed135f15f4cad1fa2c"
+        }
       }
     },
     {
@@ -194,6 +222,20 @@
           "rhea-command-reach.webp",
           "rhea-outfit-012.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "704b1f38499ed542152128e5a20cbc1155b2609592ec8af094b189d999bfda5c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "dcce54a1586705759767657dbf76e2a2cde638aa5d0465501083b43307a9a9c9"
+        }
       }
     },
     {
@@ -259,6 +301,20 @@
         "similarTo": [
           "rhea-closeup.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-portrait-command-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6d9a4226e4475a013a3a6d9e4d47fbb2c5c3cebdb8b088b9cbc6384203e7ba0a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-portrait-command-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ce5a3f42e808ce8b1dc57211dda0ec6e1a7f249315d3273a61b76897da17673e"
+        }
       }
     },
     {
@@ -320,6 +376,20 @@
           "setting": "Đại sảnh lễ bổ nhiệm hạm đội với cột cao, cờ tím vàng, các sĩ quan chứng kiến, sàn đá phản chiếu ánh nắng tự nhiên và ánh vàng ấm."
         },
         "similarTo": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-command-reach-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0dac50ef02ee26da65de52c58c83287de9531c8acc594e9ea600ac2a67926464"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-command-reach-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3d53d8be48914d8f006be9417e1bea94dfecda03d09b34ba06f0e0fadb837491"
+        }
       }
     },
     {
@@ -384,6 +454,20 @@
         "similarTo": [
           "rhea-outfit-002.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0a224a3f00f1233cf509c61eaede7349530e55512ede4a63384985df1c4c4dc5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "203608da96e76a967b165e12236f7ffbd1dd7a513b5a8fe43b1163404595efb4"
+        }
       }
     },
     {
@@ -457,6 +541,20 @@
           "rhea-activity.webp",
           "rhea-outfit-001.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "997e5a41b8cebf58b64e1e841538e5041464ec759c83454cf640554c4a7ac231"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1e4721166330cfe1c86d121bd65ac70a9bb082e78585f9699482efe2016f8808"
+        }
       }
     },
     {
@@ -521,6 +619,20 @@
         "similarTo": [
           "rhea-outfit-003.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3ff0dcff215fe9c8c1a9c68f44180ee5ab2f542d54c14392bb766c8b4e2bcd30"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0075e23f048f7f976235a8181581d122ae895fe62ba4b61e653126170481e329"
+        }
       }
     },
     {
@@ -600,6 +712,20 @@
           "priorHistory": null,
           "sourcePngSha256": "4a99afab9870db55468490cd6466036e96383d84ec88418f0ab6042d49ec7032"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "dcf85fe65be720a20d2c714a698514bd4d52737ca85a5289df91883dc095b443"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6bdffd362b641d6504c7ebc468b6b841ed554ecaed2a1fa6f0db1b857b0ddfcc"
+        }
       }
     },
     {
@@ -665,6 +791,20 @@
           "rhea-combat.webp",
           "rhea-command-reach.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0b301dc70dc7199f890c0005b5819975a322618363b89403cdb8cc99d835a0af"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3ddd44b75445307123afb1e16915578ea89a53f4b627da397f7359836bf3ee63"
+        }
       }
     },
     {
@@ -731,6 +871,20 @@
         "similarTo": [
           "rhea-activity.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6b40362e53e80b9f387605a9bda1ddb8d0513255ec7614cab58c0c856e28a144"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "379cde1102c3f7078bda8f651b233dc67d5a02aa81b4055de2bac6c010c60f29"
+        }
       }
     },
     {
@@ -797,6 +951,20 @@
           "rhea-outfit-006.webp",
           "rhea-outfit-010.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2e599dd91af6ae66adb5e4bc07e3328cd7108339725578a9fb2f2470b6e3559d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "13a987e81eccec0540bc8d80c80e061045e89166c3dc6fd031cd5f13f2d9f641"
+        }
       }
     },
     {
@@ -862,6 +1030,20 @@
           "rhea-outfit-005.webp",
           "rhea-fullbody.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "31a4276cb81fb4081ea4dbe22446264c3131a9da73d76f2268d4765069c55059"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "722d031ba970acf8e484b038a930bdc712fed37efb4e7efddfc682d72d629c11"
+        }
       }
     },
     {
@@ -928,6 +1110,20 @@
         "similarTo": [
           "rhea-outfit-006.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f0a91130df78543e4e6769cd3297e43b46f7d9020d9e303aadf7b6f32c694dee"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "741b5a7fd55cd828276d5cfefde4be8d287574173b092dd7d8cc4a36d887029e"
+        }
       }
     },
     {
@@ -992,6 +1188,20 @@
         "similarTo": [
           "rhea-outfit-012.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "08406cffbce5d800841a8e67b338b2062b3e9d89039ac50d3cdcbdd224fb6bea"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b6638e618c8b1ecc5708a05963c102a522a58ec583be4069fd158e51613c272b"
+        }
       }
     },
     {
@@ -1056,6 +1266,20 @@
         "similarTo": [
           "rhea-outfit-011.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7dc8111028fc89add752bde14dec46040bd91519c9c9fc3e831a0109374564bd"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d00ca2e4ae35bfcda3a9d808ce96418ee71b5a271727882fd0801f6eeda5e1da"
+        }
       }
     },
     {
@@ -1121,6 +1345,20 @@
           "rhea-outfit-005.webp",
           "rhea-outfit-013.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7b88f2405a392537cceeea01c2f221904b43abaf8d50194b49021b033647d794"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c2c4584b91dd0c43f8a8a0d3a488b4d7d474683e9966db5d875867cb5f8d135f"
+        }
       }
     },
     {
@@ -1185,6 +1423,20 @@
         "similarTo": [
           "rhea-outfit-009.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4849e44a5ebc4d5d0a8d76f885dd6b6124884947222899b1008138154156a6ea"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3ed6d0b99c1ac79aa229dea3c6b8e661437df9f906825c5430db03e28c8d3125"
+        }
       }
     },
     {
@@ -1250,6 +1502,20 @@
           "rhea-fullbody.webp",
           "rhea-outfit-006.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "756d0bc775235704b8d6978c7a89096b8fb5aa83de4dc178b551bb090715905d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d962e936d8ee83cabe0a7ed39c67d06bc9f11120021d8c0cfa597a56eeefe1ac"
+        }
       }
     },
     {
@@ -1314,6 +1580,20 @@
         "similarTo": [
           "rhea-outfit-010.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8705d62b9f2e6e1e74dbbca572c878e34010141584e8d41346d4c4914cf445b0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a1eea7cee32e3aca77c84a848194f06dde41c148aa9cfdb68632dd84dacf0d43"
+        }
       }
     },
     {
@@ -1384,6 +1664,20 @@
           "rhea-outfit-015.webp",
           "rhea-outfit-016.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "96ac4eac7271430c455bb9fc071b96baea3ecd47a8472c0ac98634e67021d009"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2fdcc1483a12494accdd30dca4bc51b75f0bf7ccb1465f6c3419c8d6e9321c95"
+        }
       }
     },
     {
@@ -1454,6 +1748,20 @@
           "rhea-outfit-014.webp",
           "rhea-outfit-016.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2f73715ab2e4690d8fea29f8e629efe9da2f76364474277fe0fb65733696ac1b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "de1dfc10a993fc5cc1ff5e3fbea09745e598f7582f72052a0daf70a063c83bd9"
+        }
       }
     },
     {
@@ -1534,6 +1842,20 @@
           "rhea-outfit-014.webp",
           "rhea-outfit-015.webp"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "db1dc063d19ded9ce346bc8a377bdc65e603c9bbf33a531747ef105dafd30ef9"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7f9e1f01e68cc68e12193d7ff95b1edbcef43afdcf58dd7edab08496f36970c0"
+        }
       }
     },
     {
@@ -1582,6 +1904,20 @@
             "lens",
             "exact fabric composition"
           ]
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c0438fc7cbfd52818633dddaa6c45328ce82f66f2ea95576a5a0e67d863a45cb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1d186733a8ef72d4a57e41df43a5a8791259d6ed10200e37e5e2da9a3a772de6"
         }
       }
     },
@@ -1632,6 +1968,20 @@
             "exact lens"
           ]
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "17e867d08ce81a2ef4d2531df982ffc457257fcaf1fc9832d5e89214d031f1ec"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c1550ccff97f494b10f31d66b699d0898e833be6ed9191107d3a1e4e9c342e93"
+        }
       }
     },
     {
@@ -1681,6 +2031,20 @@
             "exact lens"
           ]
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "10b7a6c9b7ae04b66d1d60c4016bedc9eebb5fe64595f653c5bb5ac31caac513"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7b087e1169cf9c22b27effb2c44c07a9a6ed4924c88edfb7d0b8ca346bd03c72"
+        }
       }
     },
     {
@@ -1723,6 +2087,20 @@
           "props": "Túi xách nhỏ, lan can kính, tháp thành phố, phi thuyền xa, hoa tím ở góc sân thượng.",
           "distinctFrom": "Không giống outfit-019 họp chiến lược với tablet/váy officer trắng và sĩ quan; không giống outfit-017 lễ hội đèn cầm lồng đèn; không giống outfit-007 cà phê đọc sách. 020 là váy nghỉ dạo xòe nhẹ ở đài quan sát ban ngày hoàng hôn.",
           "doNotRepeat": "Tránh lặp váy trắng lavender xòe + túi cầm tay + tay tựa lan can kính + skyline hoàng hôn."
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4556f2016b28099dd38ae085dcc71d21062f4ca3628ad2ed2bda45bf7d0c5a54"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7c074bf5ddcc06bfc012573b03fc59cd3e0e47b3d7b2a52c26423ae424ee9a9c"
         }
       }
     },
@@ -1767,6 +2145,20 @@
           "distinctFrom": "Khác outfit-020 váy dạo phố ở ban công hoàng hôn, outfit-019 váy chỉ huy trong phòng họp, outfit-008 nhiệm vụ tuyết; 021 là chuẩn bị vào cockpit với flight suit và mũ phi công.",
           "doNotRepeat": "Tránh lặp flight suit trắng+tay trên chiến cơ+tay cầm mũ+hangar cockpit mở với góc máy thấp."
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "577da7e017c8961c00bbb51cc11c65896ab6627e8148f72a86d14e133069315c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0432ea8684001564343b65ca4b9ac38269a7f852a4781f5af478acbb256fca09"
+        }
       }
     },
     {
@@ -1810,6 +2202,20 @@
           "distinctFrom": "Khác outfit-019 họp chiến lược trong váy officer trắng, outfit-020 dạo phố váy trắng tại ban công và outfit-017 lễ hội đèn: đây là đàm thoại ngoại giao trong đại sảnh với váy dạ tiệc champagne bất đối xứng.",
           "doNotRepeat": "Không lặp váy champagne ánh ngọc trai nhiều lớp rủ dài + nâng ly giao tiếp với đại sứ + tiệc quỹ đạo tím vàng."
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "fe83435d6aeeb553be57854a10be3feea5094c5a98db91b35a8e7b260e55c1a6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7cf7fdc3ccee747cd5bcde5952f08b1d368d0424550384dfa1c792725df5db50"
+        }
       }
     },
     {
@@ -1852,6 +2258,20 @@
           "props": "Máy ảnh nhỏ, túi xách, hồ hoa, thác nước, bàn bánh ngọt phía trái và những toà tháp tương lai.",
           "distinctFrom": "Khác outfit-020 dạo phố ngắm hoàng hôn cạnh lan can và outfit-022 trò chuyện dạ tiệc: 023 là tham quan vườn sinh thái ban ngày có máy ảnh, hồ và thác nước.",
           "doNotRepeat": "Không lặp váy nghỉ dưỡng trắng-lavender nhiều lớp + máy ảnh + ngoảnh nhìn qua vai tại hồ hoa/thác nước trong vườn kính."
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c0472637a08386bfcecffc269afc34b5ce417ea54e236d9f92adb0487c6c05e7"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/rhea/rhea-outfit-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1ef74ed25f0765476c0720868e34bb95f8cf3637dc9655a0ee799189e20d0043"
         }
       }
     }

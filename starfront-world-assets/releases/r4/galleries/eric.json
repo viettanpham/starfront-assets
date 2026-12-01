@@ -29,6 +29,20 @@
         "height": 1536,
         "sha256": "2e5e155e62262f4ee3a0c645f47f340c4761163fd33a7fb34e65c3f4046c72cb",
         "metadataStatus": "VISUAL_DNA_SUMMARY_ONLY"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1e71302c796f50970ba3c17b75549f8ed0bf8e1bfee8277720f9590fa1675d8e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a5330212009ee19c6c27ba128834be58580781f84c8cb5912bca706a1a632d9b"
+        }
       }
     },
     {
@@ -53,6 +67,20 @@
         "width": 1024,
         "height": 1536,
         "sha256": "384314ac8909c5229557a548d784e3d8ee8faa2ec18eb5828e21e022a4ba25ab"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "27ec2766bd76e9d0ce744873a2acd09cb3087a3855d16f85a7b3fbb02ff77bc2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e474eab0ce89b45afc6cb72858d8ef6663fa383ee4ec55d671c67a86e4b0230e"
+        }
       }
     },
     {
@@ -77,6 +105,20 @@
         "width": 1024,
         "height": 1536,
         "sha256": "8bbcd27187b3717f4075728155eaa57507a6e5890645b8b8ef8dfb3db707a9b5"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "02b94530d9396e8b62d884d4cef008bdde2b24680620a773c32e9f56d82f098d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d3a77c8fd3864a4afc11ed49044cde520bdb1db32e0a44e86030244092bfa8bf"
+        }
       }
     },
     {
@@ -102,6 +144,20 @@
         "height": 1536,
         "sha256": "718914d0100e30154280f9d52205bd90bbb6378a4252764b0359db059ec70f2b",
         "metadataStatus": "COMPLETE_OBSERVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "bb9b3dbca09ac7b8e25e4029dfb8c8c63ef819cfb3d3ccd18ac5c4c49dea35c4"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1aef7aa1490b1674e87fbd94541e4be4e57f12b7ac658a9ad569efeae308fd35"
+        }
       }
     },
     {
@@ -127,6 +183,20 @@
         "height": 1536,
         "sha256": "e5fc177fd0c26585073117c5b6a72961e1eeac03b2d023af0d2c94e18a8674f6",
         "metadataStatus": "COMPLETE_OBSERVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d472f759825907d73ab4a46c75543b90328b5ede5314691c45e59f45d6f7b402"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0745ebe8cd34546053bab555c4f26a27f38a49ed73af34034bbb9ff71a05caec"
+        }
       }
     },
     {
@@ -154,6 +224,20 @@
         "metadataStatus": "COMPLETE_OBSERVED",
         "category": "CASUAL_STREETWEAR",
         "description": "Eric đi dạo phố học viện không gian, bomber đen đỏ, áo thun xám, quần cargo đen, tay cầm cà phê, tay còn lại đút túi; khung dọc cắt giày."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6bfcffdcf6981592a7a3a3573651365088e0cffc474c19e3390b6a156a3a4b52"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "29574dc62a530730194a0c5b3f817b3c57d0f328e78328c2a16865c11b59707e"
+        }
       }
     },
     {
@@ -179,6 +263,20 @@
         "height": 1536,
         "sha256": "d8a34e3ad9d5568012de0832459dbaeb26ac3614207e66193458afd7165b85b2",
         "metadataStatus": "COMPLETE_OBSERVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a7d1312cfc6a9b44e6c9025b30ab2e4eb902e10edde95a1109507fe165acaaed"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0f8f3137d32b0af051fde0c93ff827301584a1ed2d9ad3d4643de7a58ad7fbed"
+        }
       }
     },
     {
@@ -206,6 +304,20 @@
         "metadataStatus": "COMPLETE_OBSERVED",
         "category": "FORMAL_OFFICER",
         "description": "Eric trong quân phục sĩ quan đen đỏ với áo choàng dài đứng tựa lan can quan sát hạm đội ngoài không gian, một tay giữ mũ sĩ quan, ánh sáng hoàng hôn quỹ đạo."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8e9be4309a946199e965edce3f5e833bbf001ec57e763333b94d36b648404a78"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "795ed25528af9aaa8cc6e8cc068ef863445926f70d3a6967ba2d87cd7dc774da"
+        }
       }
     },
     {
@@ -232,6 +344,20 @@
         "sha256": "13a9ee4d5e1dde33661cc4dc85215299548b2d2d33c0e56ad538688a0391458b",
         "metadataStatus": "COMPLETE_OBSERVED",
         "family": "COMBAT_MISSION"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4cb0747a2066f577c5467399446f47e2ca90ca54df9b65bcd6b262af5cfc0987"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "97d2b6f23dd7883a487c1948d73a12d459fb1c1b570fe45488271baf88a3aefe"
+        }
       }
     },
     {
@@ -258,6 +384,20 @@
         "sha256": "ae318ffce6c1b96bbc5f21a0a89ba68cb0be7ebb56480a7b87ed4a96183586b8",
         "metadataStatus": "COMPLETE_OBSERVED",
         "family": "TACTICAL_TRAINING"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "19448324cf30d29388d08620f93710dc3efcc0f2a328bf02666d81c5db780966"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3479d8df833b52f822e8d5343f9ea1bc0c8d10117b94e7929b21f480ee9bd867"
+        }
       }
     },
     {
@@ -284,6 +424,20 @@
         "sha256": "451a087eedf04ca86582579e92c58af17e0634b17ecfe86d2ab942b8696ffdf0",
         "metadataStatus": "COMPLETE_OBSERVED",
         "family": "FRONTLINE_COMMAND"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cfcee9375e6cf487a8add5edd6c85e159c00a1fa93c1250e225a62b2c42fdbeb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6436d3e9ab7f19c6ca152d29fc27dad6643718ab009d0a657c33b9a2653c3168"
+        }
       }
     },
     {
@@ -310,6 +464,20 @@
         "sha256": "1a2b578a32fba3140008d6a3e93a253473a9822089fc6083062d9e25b000f612",
         "metadataStatus": "COMPLETE_OBSERVED",
         "family": "GEAR_HEAVY_ASSAULT"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "873c4894b482742a77537410b309acc2425f08d0768f5a8385bf677ad84728a4"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bbc94f89822de0c1f324ee2f6387c78c37c0c34c8d7c46b43d51226db99a14c0"
+        }
       }
     },
     {
@@ -338,6 +506,20 @@
         "family": "RESORT_RELAXATION",
         "visualDescription": "Eric tóc nâu đậm, thể hình cơ bắp, nằm ngả trên ghế dài cạnh hồ bơi vô cực của resort sinh thái ngoài hành tinh; một tay kê sau đầu, tay còn lại cầm ly tối màu. Áo sơ mi mở màu trắng ngà ngoài áo xám nhạt, quần short màu be/xám; xung quanh cây xanh, thác nước, vườn và kiến trúc sci-fi. Phong cách cinematic semi-realistic anime. Ảnh đầu tiên được user chọn, không dùng bản resort thứ hai.",
         "sourceImportStatus": "NOT_VERIFIED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "caa01f1dc3a1a5e184e1c9599cedc9dc43380006566fc54a13b397992700d24f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3e119a1099b6a066273728d6ed9f40dc0cef8217742df5156c255cf8c264adc0"
+        }
       }
     },
     {
@@ -367,6 +549,20 @@
         "visualDescription": "Eric ngồi trên thùng thiết bị trong xưởng bảo trì chiến hạm quỹ đạo. Áo ba lỗ đen, quần kỹ thuật đen đỏ và găng tay; tay phải kiểm tra cụm động cơ lớn phía trên, tay trái cầm thiết bị kiểm tra. Có màn hình kỹ thuật, đồng đội và hành tinh xanh ngoài cửa xưởng. Góc 3/4 gần toàn thân. Đây là GEAR Maintenance After Mission, KHÔNG phải Zero-G EVA.",
         "antiRepeat": "Không lặp cảnh ngồi trên thùng hàng, áo ba lỗ, với một tay chạm động cơ trên cao trong hangar.",
         "sourceImportStatus": "NOT_VERIFIED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f20503f24362606a9b36adea91972164484354a90cf48380b0ba621ab3770658"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "287712f6d8e7c620ada9a0b4522bf209ced4dcd1ce6f9a14821787b5848b6240"
+        }
       }
     },
     {
@@ -396,6 +592,20 @@
         "visualDescription": "Eric cơ bắp tóc nâu đậm mặc áo thám hiểm chiến thuật đen/xám viền đỏ, găng tay và balô kỹ thuật, đang bám leo vách núi đá dựng đứng trên hành tinh xa lạ; một tay vươn bám đá, tay còn lại chống giữ; góc rộng dọc gần toàn thân. Thung lũng xanh, hồ xanh ngọc, nhiều thác nước, núi cao, trạm/thành phố sci-fi trên vách núi và chiến hạm bay phía xa. Ánh sáng nắng ban ngày, phong cách cinematic semi-realistic anime. Không thấy rõ trạm liên lạc hư hại.",
         "antiRepeat": "Tránh tái sử dụng leo vách đá với balô đen-đỏ trước khung cảnh thác nước, tàu bay, đô thị ngoài hành tinh.",
         "sourceImportStatus": "NOT_VERIFIED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e1ec18e01e5642d30a196cb1494a7587a6c022977cc6e6de42128d44ebe9375f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/eric/eric-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0edbed966148c210d72ee572facb0ac7257c9b92682abc4766281341e088f1b1"
+        }
       }
     }
   ]

@@ -1,0 +1,46 @@
+name: Promote dream_ace_v2 channel
+
+# Edit starfront-world-assets/channels/promote.json on branch dream-ace-v2 and commit:
+#   {"tag": ""}                       -> stable = the release preview points at
+#   {"tag": "v4.1-assets-r4.1"}       -> stable = that release (use an older tag to roll back)
+# Players read dream-ace-v2-stable.json.
+
+on:
+  push:
+    branches:
+      - dream-ace-v2
+    paths:
+      - 'starfront-world-assets/channels/promote.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pilot-asset-release
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Copy release to stable
+        run: |
+          TAG=$(python -c "import json;print(json.load(open('starfront-world-assets/channels/promote.json')).get('tag') or '')")
+          args=""
+          if [ -n "$TAG" ]; then args="--tag $TAG"; fi
+          python starfront-world-assets/scripts/update_channel.py \
+            --channel starfront-world-assets/channels/dream-ace-v2-stable.json \
+            --copy-from starfront-world-assets/channels/dream-ace-v2-preview.json $args | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit and push
+        run: |
+          git config user.name "starfront-release-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add starfront-world-assets/channels/dream-ace-v2-stable.json
+          git diff --cached --quiet && { echo "Stable đã ở bản này, không đổi."; exit 0; }
+          git commit -m "Channel dream-ace-v2-stable -> $(python -c "import json;print(json.load(open('starfront-world-assets/channels/dream-ace-v2-stable.json'))['releaseTag'])")"
+          git push origin HEAD:${{ github.ref_name }}

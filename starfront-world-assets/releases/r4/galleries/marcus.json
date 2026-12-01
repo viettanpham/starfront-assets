@@ -27,6 +27,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "51a51a6c752692851f2d684a41e6527d2dbdf68184303fc0837d3ea59452cc94"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f4c7cf0327864818f45985c90644d8d93e2e7b358aeeaae3bc274776f589d0c4"
+        }
       }
     },
     {
@@ -50,6 +64,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "59f55451ecedcb99f5fe17fa0cf2e51021f18cefb38964425672ba574a2b5d90"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2b0c08e19ab7c112c006fe1cdf4f6ea37c47c28bed3b6ca71e6beeaf6ecbc3e8"
+        }
       }
     },
     {
@@ -73,6 +101,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6b3bf1887c74353704cadedecd670df0763aa4005069a083db650e52c3d5e5cd"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "dcc7dd4700a9e5eda45a0a1cac03d32ec5f718a0a240d194ba31b7e61c1e1de4"
+        }
       }
     },
     {
@@ -96,6 +138,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c28a29ac8b6af2ef88dff53bd9df98a5e09761311dfbfcb95fc7b60b81cc4499"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7951649f07427d4fe06f94c6006b6d15a66c0471101479538dc96fcb55f98a28"
+        }
       }
     },
     {
@@ -119,6 +175,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a5d8be756b85685c30568d468b526d83498ec5faa1135bc87073a939d5b51187"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9b4469926060ec43d1f599c1174eefeed09ffed21bb86a40e4ec023e200dbc70"
+        }
       }
     },
     {
@@ -142,6 +212,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "80f9ffc243ef58d95c97f3546345d4953312a8aa7ecaaf40c2a380f2c19df5de"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c3eac7644c1e03d9a5bca681d0813a190cc99fae173f3ccc82d72123dd386366"
+        }
       }
     },
     {
@@ -165,6 +249,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "878131c92be0de0902f04baa4f61d51c354c3694f0df39114ab3ac95d450f614"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1d9a4e32164d5337a0d6b0a4f24dce2e5fa542a1af1c12b1b919cddd135feddb"
+        }
       }
     },
     {
@@ -188,6 +286,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7ac63b7d2d5948025c01d69e08332cb7300b1bc73dbc30b1bc1eb5cadf59e9a3"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a0fa2d221a34c1b1592f77fd9004b9faae7ad9db779519b2c1803c146ea5349c"
+        }
       }
     },
     {
@@ -211,6 +323,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "56c6b927ecfe1a5cdc75118917f8fe707141a7f442019abe25a2aa6bdf4aa8dc"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c2a93b130e005afe11f838130ff576d53d1b39e9b5a653fcb3f74a4e55f3c906"
+        }
       }
     },
     {
@@ -234,6 +360,20 @@
         "width": 1024,
         "height": 1536,
         "approvalStatus": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4b4ad3a19a170a866296e319ec22e06c17022f7392a3e75e155697a497895c23"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/marcus/marcus-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4cc0a6afdc8c11d06d0add78da4acd81883472c8579b41a0717e9b117cae88f9"
+        }
       }
     }
   ]

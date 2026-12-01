@@ -1,0 +1,82 @@
+name: Auto release pilot assets (dream_ace_v2)
+
+# Drop images into starfront-world-assets/incoming/pilots/<pilotId>/[<category>/]<file>
+# on branch dream-ace-v2. This workflow converts them, makes thumbnails, updates the
+# gallery manifests, tags a new release v4.N-assets-r4.N and points the
+# dream-ace-v2-preview channel (same branch) at it. Stable is changed only by
+# the "Promote dream_ace_v2 channel" workflow.
+
+on:
+  push:
+    branches:
+      - dream-ace-v2
+    paths:
+      - 'starfront-world-assets/incoming/**'
+  workflow_dispatch:
+    inputs:
+      force_tag:
+        description: 'Tạo tag mới kể cả khi không có ảnh mới'
+        type: boolean
+        default: false
+      note:
+        description: 'Ghi chú cho bản phát hành'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pilot-asset-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Next tag
+        id: tag
+        run: |
+          last=$(git tag --list 'v4.*-assets-r4*' | sed -E 's/^v4\.([0-9]+)-.*/\1/' | sort -n | tail -1)
+          next=$(( ${last:-0} + 1 ))
+          echo "tag=v4.${next}-assets-r4.${next}" >> "$GITHUB_OUTPUT"
+
+      - name: Process incoming images + backfill thumbnails
+        id: proc
+        run: |
+          python starfront-world-assets/scripts/release_pilot_assets.py \
+            --release-label "${{ steps.tag.outputs.tag }}" | tee /tmp/release.log
+          tail -1 /tmp/release.log >> "$GITHUB_OUTPUT"
+
+      - name: Commit release, tag, update preview channel, push
+        if: steps.proc.outputs.CHANGED == '1' || inputs.force_tag == true
+        run: |
+          git config user.name "starfront-release-bot"
+          git config user.email "actions@users.noreply.github.com"
+          TAG="${{ steps.tag.outputs.tag }}"
+          git add -A starfront-world-assets
+          git diff --cached --quiet || git commit -m "Release $TAG"
+          git tag "$TAG"
+          SHA=$(git rev-parse HEAD)
+          python starfront-world-assets/scripts/update_channel.py \
+            --channel starfront-world-assets/channels/dream-ace-v2-preview.json \
+            --tag "$TAG" --sha "$SHA" \
+            --counts-from starfront-world-assets/releases/r4/manifest.json --note "${{ inputs.note }}"
+          git add starfront-world-assets/channels/dream-ace-v2-preview.json
+          git commit -m "Channel dream-ace-v2-preview -> $TAG"
+          git push origin HEAD:${{ github.ref_name }}
+          git push origin "$TAG"
+          echo "### Preview channel -> $TAG" >> "$GITHUB_STEP_SUMMARY"

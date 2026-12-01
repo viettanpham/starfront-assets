@@ -54,6 +54,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-fullbody.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6793a10901e84f53fa2ba242cce895feb717e58518a1c9dc62d922b86f8b27a8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e27b745f21e95db925da54b1ec74b2c0cdee4090959c177a73f6002dd9ce97f0"
+        }
       }
     },
     {
@@ -104,6 +118,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-portrait.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "79762f720a58e5faec9f408a6001cd5a6009b0b41c3637af0e619066c00e467f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c6b9cf359765a5ada39ae00410f6428ab439d1e02daed1ec79b362c09fbb78c1"
+        }
       }
     },
     {
@@ -154,6 +182,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-combat.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "26f4fa265869b9768a811a3b29e070fc8ad32d70a0dcb65e814e0cc5a06eb866"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e923df94f4379d779f012404fb650f74f56c0bafbf380556a84719e41c67fc7e"
+        }
       }
     },
     {
@@ -212,6 +254,20 @@
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-closeup.webp",
         "sourcePngSha256": "6dc790d702a9b63729a48439b709a9c31748b52486ebcb537283050b0f56dbf4"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9d38489c034a4a6398a25a8f173b02f39af8c4441f98083f676ab375915fd179"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ad29be8f58881f130e2069ae77c0028a85d7324f990eb9c6da31accdca847041"
+        }
       }
     },
     {
@@ -262,6 +318,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-activity.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "048622492575e40dc3980218463d130daf35e65b2c8865e059ad57722c044bc2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4fc2b30d61f3f0ce3983a6e29a19068cec3924e26d868af32741c2ff494dfa3d"
+        }
       }
     },
     {
@@ -312,6 +382,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-001.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ebabe270272caed7fb4d328b72bfa259a0e245bd0ae1593f85c07975f9aec3b1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "71d69e8262307407c87506d321fb5c44132c630556d055ce3ead741767a2abea"
+        }
       }
     },
     {
@@ -362,6 +446,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-002.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7f12e208d349c6455b947c5d82f50dff45d640dcf28529d4eabf44478cf68158"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ff089bc671c9e33abc1646d582449eae22136378e97ddbf95ac2ef686763ace4"
+        }
       }
     },
     {
@@ -412,6 +510,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-003.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1dae501f5435e98a80bbeef5f4262b990fa140a6fb814b5d3a4e9e8a9281be28"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4dcd434ea3f770b6152ec4d98dbf701ed53460e4f9f2f353a6225d8cc1fa70e8"
+        }
       }
     },
     {
@@ -462,6 +574,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-004.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "bff56a9b7b65f013f282dd3030bb9e6d2ab4805c0255f081cb6c884fdd6b43bb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "78ed525122fcb0bcc87bc34830cbc2020d19f465d4c47637dd7fca278fa33b2f"
+        }
       }
     },
     {
@@ -512,6 +638,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-005.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2b175ea4f1e9ef6f25a925b23f5af9ff206af1e5fabca8d27607eeb166b1d8fc"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2d488cabc48f3bab413cd1814ab0ea50b9c3b246e0f9e8cfb7fe164c9403e349"
+        }
       }
     },
     {
@@ -562,6 +702,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-006.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2bae8fca71e618a963cc5925cd69ab93abbd4f63d02cd6969e624199ba1d7502"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "74a7799d1e4672f35ff0342d9713399d40677cd071fa6f85faa51c7809e666b2"
+        }
       }
     },
     {
@@ -612,6 +766,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-007.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "949547553cfc075ce7de7a0e231cf8bd25b2e5189b31423331506a0569b76e47"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "570b5fffadb3941c5320cbddb962cec64ade46534f7af0ccde086d16d45b68ed"
+        }
       }
     },
     {
@@ -662,6 +830,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-008.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "93f55c93267046456f56a1abef5be2d6d525b981451feaa02b9c20a3038532d8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2f314aa7b61b4fdd3cb05638ecdaa70293cbb0d392187fb936c4a7efdd0932ab"
+        }
       }
     },
     {
@@ -712,6 +894,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-009.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c0b9e40ce94b8ba3dcb72b4853fc4cafb2bb2af81e207ff32e39fe1c2578bc4a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f689b708b78cc76a3e054d82c388c59f8478e11e8e69faeb59f93ae964ad4c73"
+        }
       }
     },
     {
@@ -762,6 +958,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-010.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f717a6ecebbc041c89a1a6cebb2dc1985d8410ee8e78e71c488a5531fb42a361"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8bddc2c14ad136bbe0ea53650e053c695cabdda51fda138f2ac4a187dea13b31"
+        }
       }
     },
     {
@@ -812,6 +1022,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-011.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a1fd1e6258915d029a9455dfc4e03045c0e131baefc26dbf08a2d475c05c690d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "86292152d15b98ba36f3c8dc0b798514b7ef34c9bb02b52486dcfcef4fbc3048"
+        }
       }
     },
     {
@@ -862,6 +1086,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-012.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "01d7b83c04d5c316bda213a1421b37f05956dc5bcb8cdf5346e626af645dd1b2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "dff7d98ffbb3f41ed1f644851c7cdda59c1be332555cb912d0a65fe01b7db5b9"
+        }
       }
     },
     {
@@ -912,6 +1150,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-013.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b4650b59f384926630d29f99c7e5ce8981596de807792d0aea0c752fce6d2beb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "fd14f373ff6b63b265177eaca0246637c1d00a1bf83b92e39b0ea34121d2c980"
+        }
       }
     },
     {
@@ -962,6 +1214,20 @@
         "review": "USER_APPROVED",
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-014.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "79fd3c656b75965c92b13a00bd47435c507f5baa7e443ec3152c75e77d563687"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "da6780e594811868d33e2491ae323b66303dca69bc9b50ade800e618451de844"
+        }
       }
     },
     {
@@ -1016,6 +1282,20 @@
         "uiSourceImported": "UNKNOWN_VERIFY_REPOSITORY",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-015.webp",
         "beachTravel": true
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1fd0d79ddf7616f7425cb9844ea1421e12ff3c0c127dc0bb712eccacd6dd0fbd"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "dcf62ae5f73cfb342de09e58bc78487284d4da3c9d424ab71dd20ff8d07e08d3"
+        }
       }
     },
     {
@@ -1071,6 +1351,20 @@
         },
         "metadataStatus": "COMPLETE_OBSERVED",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-016.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "81325c8b377ea097e59eee13e3767f5623420f18ddf1a488550d951b3319c5bf"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "531f53c6c30a32743fe57c0394dad442408b360fa9c667ec067606b0cdb5ddd6"
+        }
       }
     },
     {
@@ -1127,6 +1421,20 @@
         },
         "metadataStatus": "COMPLETE_OBSERVED",
         "imageRecordRef": "NOVA/nova_image_metadata.json#nova-outfit-017.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9113a9dcdba7507613ff13385262c8f2869a2cfe749948d259ea9e82602f0f6c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ebfe38aa5f7e54d6e94f952f2e3ff6a8751504f44f499bc3d137b8f9021abb55"
+        }
       }
     },
     {
@@ -1185,6 +1493,20 @@
         "artStyleApproval": "USER_CONFIRMED_2026-10-26",
         "approvedCandidate": "VERSION_1",
         "rejectedCandidate": "VERSION_2_LEG_CUTOUT"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "20e5f66b64ccc4317d788be86dcfa882df3eb701e7a65a3bc91c398b0f9b36c5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d184eb8997cf7f879adf2652b5a67b890af9b5d52193048b7a0fd9d825337bc9"
+        }
       }
     },
     {
@@ -1241,6 +1563,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "USER_CONFIRMED_2026-10-26",
         "approvedCandidate": "DESERT_FIELD_USER_APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e7e709297123e2a778445d81ce22db0a6557d95346f4531c3b522ebad88bfdea"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/nova-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e4ad85d927b364502e3efa7f360457c3d97b16947207a2063f32accb63fdfd1a"
+        }
       }
     },
     {
@@ -1293,6 +1629,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "a_high_quality_cinematic_anime_style_cgi_illustr.png"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "880f5be657938bc82ce174317db972d2e67f4b924e925118a4cfb6806dbf006c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "59d176220d25c263a36f29908a20181c513a16122fbdd92d1ccaf3a5314b9114"
+        }
       }
     },
     {
@@ -1345,6 +1695,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "a_cinematic_highly_detailed_anime_style_3d_ren.png"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7b5656be7dfc92c0586a55e79997be4f14b3304ea3ce1f4659ca1c1e74407329"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8f2712e414c57762abef310ddc152325a1d2b4857ae8a9e241f8c7eaf380fb1a"
+        }
       }
     },
     {
@@ -1397,6 +1761,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "a_high_detail_sci_fi_anime_cyberpunk_illustration.png"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "194d627dd7db92f2b4fad4ff228bee28064c31962a1f0b0492834570dd306f8a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c6523e87ca595649840fa81f84c2b4b8e632a7bbd8d1357e0a2c472ebe93858a"
+        }
       }
     },
     {
@@ -1448,6 +1826,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "a_highly_detailed_cinematic_sci_fi_fantasy_anime.png"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "01c0ac8c0dfe912c97821e57fdd1516eec32d0ad917769ec7d93bda4ea9a0571"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7f764a91df0fae5f933c9513bbd9638ce58ac0a3b859d27ec52cd8ea456c3ab9"
+        }
       }
     },
     {
@@ -1499,6 +1891,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "nova_lên_tàu_giữa_đô_thị_tương_lai.png"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-024-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ac3b0ae8583830528b58c884bbb0899175c89f639303db58db21bf0ce724f3f0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-024-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "93e61577bc8fd6e481fbe73107b843bba9c923947cef2c8f47beab3b2520e11c"
+        }
       }
     },
     {
@@ -1550,6 +1956,20 @@
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI",
         "artStyleApproval": "User-confirmed Nova B03 2026-10-26",
         "approvedCandidate": "VARIANT_3_KNEELING_SAGE_FLARED_DRESS"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-025-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a383bcb5fe3d9a0a33acc0f86752b417fdebdb4fd1a7cf964830700ab9a8793f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/nova/NOVA-OUTFIT-025-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f7eb8ad7f3d9f45af3c4441261c10374fad12b312958414e00b98f7b34a8855e"
+        }
       }
     }
   ]

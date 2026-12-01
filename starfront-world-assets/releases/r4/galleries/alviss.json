@@ -31,6 +31,20 @@
         "quality": 93,
         "sha256": "17172b9636c1467f448c66c399026c2d46a3eff01c9b53f135aceff782078c69",
         "path": "images/BATCH_01/alviss-fullbody.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d0a61cf8af64f4a355a79a4e67694d97dbb89556e51cf047ecc98550bcc5a313"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0c728e494e09e6b311742902da642eaa4d3712ddcec9818602dded53d7620f9e"
+        }
       }
     },
     {
@@ -58,6 +72,20 @@
         "quality": 93,
         "sha256": "51ba2cd5206f8c64835339ce79436c3fd82fc28f0f5716d93e26a0583046f21a",
         "path": "images/BATCH_01/alviss-portrait.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "09af0d0909a9d07ae21c80264e7e1b3f618c95b44f2fc36eb7dbb49399e7accc"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1a51a9577519a889c71ff11949722fb951d7301c146f9fb9d3459edc90baf943"
+        }
       }
     },
     {
@@ -85,6 +113,20 @@
         "quality": 93,
         "sha256": "91c32ad55319df7804329b7ceb9f561788c08b36891d5da4463ea43e8e044c04",
         "path": "images/BATCH_01/alviss-combat.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d6e0b16d034bbe5f882f52352d9a828120d0dd8fe0931826417733bee8d2a276"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8d2ebcd2d876e0b7034d6ae33af1799200d9e0fac55dd031b8d0653afff9a107"
+        }
       }
     },
     {
@@ -113,6 +155,20 @@
         "sha256": "56ba6c67e7ed8ec83bdcec7a0354936eede48d02b3a8b1d41e248b19e736d1bc",
         "path": "images/BATCH_01/alviss-closeup.webp",
         "description": "Cockpit gear battle; eye focused forward; black/orange suit, hands gripping controllers; framed above thighs."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "12aa0c2b8d7a10f13d60d546ffa477650caabde2ff290cc95050703a75807540"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "5b96bdb563626bf3bb2cbe6f18c47f737b50b7e08e1c51cb8bda0d3df0b98a0f"
+        }
       }
     },
     {
@@ -141,6 +197,20 @@
         "sha256": "278d388fb65704434f49a3e4327ed3a856e910179e227b1ac16cb309b621db26",
         "path": "images/BATCH_01/alviss-activity.webp",
         "description": "Alviss in flight cockpit, three-quarter side profile head clearly turned down toward main controls and blue/orange HUD, tense focused gaze away from viewer; both arms on controls; battle ships behind canopy."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3ff3b32d723693e84ab4fe0697022d7e340016d58bcb621f9efbd1736922578d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "09c5a88c50a2c22a70733c4479b1c4f0e758bc5d6fd56f6a811b08cedc11bfe4"
+        }
       }
     },
     {
@@ -169,6 +239,20 @@
         "sha256": "038dab55f3fadd214681089cd625e5e00a2911616370f86a2908f71dea35dfb6",
         "path": "images/BATCH_01/alviss-outfit-001.webp",
         "description": "Academy: white shirt, black tie, black/orange academic jacket, cadets and space campus; 3/4 crop; user approved."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0e401cac9e04eac94a0d634a9b28620dd183b31e181d8ebee42ff46c548deb09"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9e012401a85365239e2737952afd883d2e85f5ce12ae5914afae105be64773a0"
+        }
       }
     },
     {
@@ -197,6 +281,20 @@
         "sha256": "f7fe8b4990bfeb074ffd03daefb06b55f59d5706da7e53783433b920c1d4da63",
         "path": "images/BATCH_01/alviss-outfit-002.webp",
         "description": "Cafeteria lunch, sitting eating grilled meat with chopsticks, black-orange jacket white shirt and tie, gazing at food; user approved."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b231d2e34cd8173453ba01a8ef93aa53bb5c60ba802266efcef2cf3c0cea3232"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bcb37cd21c2f2018cab0458103a804413a7e69ba69a28d71e44e67239ade98c2"
+        }
       }
     },
     {
@@ -225,6 +323,20 @@
         "quality": 93,
         "sha256": "deaaac66e6a075fba8c57ccc2e82a1e225aba59a8ae52c7704d793e995d866b6",
         "path": "images/BATCH_01/alviss-outfit-003.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "30ff0834f8f5af29e7c0ad6968c21b6968e78eb79d9819a2913c3d69f2b2c15d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2283c73d475576c1d61f7b7c952cb2a6381006f818314f3713fef06a1d6b5301"
+        }
       }
     },
     {
@@ -253,6 +365,20 @@
         "quality": 93,
         "sha256": "78b9b93a0b8e196be48ebb4b7a5772d7c717ba345fc62a9a0b9fabaa741ff460",
         "path": "images/BATCH_01/alviss-outfit-004.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5125dd0b1832bfb533873f29e9985b21b2f0c456e0603b98cae136a16e1ac476"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2f79dcd1f92ffafade88ad8ba613f093e3b5f98e4201f69bb06a69bad07f4cc2"
+        }
       }
     },
     {
@@ -281,6 +407,20 @@
         "sha256": "26131dd55efe8f9855b9cbe2bc11345a3a5533a25c3e90f4f8b340ad2069ff6f",
         "path": "images/BATCH_01/alviss-outfit-005.webp",
         "description": "Agility fitness obstacle-vault training at holographic academy; black athletic tee, black shorts, training shoes, one hand braced on obstacle, dynamic airborne motion, full figure."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ff91861b3cb195b7474f98ad011fba958c4633c997801c223751dbf915699f48"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/alviss/alviss-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6277c9a91649315583e847baca190d90b7e51e0429abe7590caf7514023fc4ef"
+        }
       }
     }
   ]
