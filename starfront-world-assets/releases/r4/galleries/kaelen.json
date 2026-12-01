@@ -42,6 +42,20 @@
           "filename": "kaelen-fullbody.webp"
         },
         "family": "TACTICAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "35d409c599b5f3e70b122f6fe991a586eacdc9d40b095eba1b0e5c16deb33a99"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "249fd6a05244f96df0d2d5e6af3942750ed83434ca264e943206f04ebebb3646"
+        }
       }
     },
     {
@@ -80,6 +94,20 @@
           "filename": "kaelen-portrait.webp"
         },
         "family": "TACTICAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "223106c4bf5a395450d4ddd526f6e2ffa1fa0dbea8667d9aa1c546ab4e90c476"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "89aaee282b47f3c78d91ed67c88a70a7cd3bf18ecab401c28689c5f50f18d4ae"
+        }
       }
     },
     {
@@ -118,6 +146,20 @@
           "filename": "kaelen-combat.webp"
         },
         "family": "TACTICAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1582a5f7200cb444b3267dc8df5ffee824cc6433a1fda558b02477782087856d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2001d9e30acc32c7a704993c8a357716dfd886d60d3ad408e2a4c23dbbb85c4b"
+        }
       }
     },
     {
@@ -156,6 +198,20 @@
           "filename": "kaelen-closeup.webp"
         },
         "family": "TACTICAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a14a1362d55f8c7c6c8d4c91e81686d215dcb2857731961f38cfb5b47a757a59"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8a6ecb6da53a669a651a6ef8992da5146cc674221d7cadd7fa6b16fc2cbb7f30"
+        }
       }
     },
     {
@@ -194,6 +250,20 @@
           "filename": "kaelen-activity.webp"
         },
         "family": "PROFESSION"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "67cd42be4fd1aab150321f2fb977e7d77e6a82421a8448735ff6355c02bab8d6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "96e16ec71d520d712e43ef6330a59c64ae7241f8590c8b788706895e545deb41"
+        }
       }
     },
     {
@@ -232,6 +302,20 @@
           "filename": "kaelen-outfit-001.webp"
         },
         "family": "ACADEMY"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cf8359ff073c57bbf191e8900764cd70f594dcfb04025b14ba4f85c32284cb3f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4b9d41a4bfc638cea048406b0f5edf1ceefaa008a049f49ffaf2981b4b24deca"
+        }
       }
     },
     {
@@ -270,6 +354,20 @@
           "filename": "kaelen-outfit-002.webp"
         },
         "family": "BUSINESS"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e094a48748566e2e3dfca5ec1e35b2fa887f9d5499836fbd1a574e62b8de9f39"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f8620b7a247c6b1d68cf3385809f3464267e752a31794dfc49b85454ea16766c"
+        }
       }
     },
     {
@@ -308,6 +406,20 @@
           "filename": "kaelen-outfit-003.webp"
         },
         "family": "CASUAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5fe642cae28a3a3c730fe42378de3937a1e61d2e38f41b99c52725addf07306b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7b87597c44863344540a58aec587d0f78df1a0394d93b9c2df969fbb4cdc886e"
+        }
       }
     },
     {
@@ -346,6 +458,20 @@
           "filename": "kaelen-outfit-004.webp"
         },
         "family": "EVENING"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "fad617b2bce0d18540287b791049b95ca7b66302f0c79e3b072fa2cfb0cd611a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ac4fa442c995c837c36458f38dfe143508f5393f3f9cb82ec14247c1566bec47"
+        }
       }
     },
     {
@@ -384,6 +510,20 @@
           "filename": "kaelen-outfit-005.webp"
         },
         "family": "HOME"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b209cb5011091a923b56425cbf4ac1e11bfa7da0b609b74d1ba309d5ab703555"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "022d385591de5652839cb59024502e4b3acc82cbffcaa3519e8e3081205f3d7b"
+        }
       }
     },
     {
@@ -422,6 +562,20 @@
           "filename": "kaelen-outfit-006.webp"
         },
         "family": "CEREMONY"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1e2b49ea57d1c0a7aa54446c2808b1394daf790feabf43f3498282cca794fc70"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "85282a1253b28e8892d30ab23305b7223006b34260b909e7ab0ecb3bfc570b9e"
+        }
       }
     },
     {
@@ -460,6 +614,20 @@
           "filename": "kaelen-outfit-007.webp"
         },
         "family": "TACTICAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f45e8f4eb82ff598c2c8d2f3f44fb26c3adead5465c6202ce73ad46c428eac49"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "88eac02ce94a12cf559f24389e987cb7002c9164a6c4dbd7e722834f92c22e38"
+        }
       }
     },
     {
@@ -498,6 +666,20 @@
           "filename": "kaelen-outfit-008.webp"
         },
         "family": "FLIGHT"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2f05ffa927f3cb01eb92aaf11985047f538f44c4aeb7d83decacbb3628285698"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b77f6e022db491c943cd8068b422aec7f4b44e1ecaba6e378d969529882cd746"
+        }
       }
     },
     {
@@ -536,6 +718,20 @@
           "filename": "kaelen-outfit-009.webp"
         },
         "family": "BUSINESS"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "21171fdef8ad272b5716a0307734f249b0289c3747a92f6c5f01ac26334a12d8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "51910d047a381b5a11377622ae8ea77927ac5526a788f16328c5b1cca407c5c2"
+        }
       }
     },
     {
@@ -574,6 +770,20 @@
           "filename": "kaelen-outfit-010.webp"
         },
         "family": "CASUAL"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7f20521d406edd316fc3c75a7bb6807a2557d5cc74f5d42e268a9737d0d2f8bf"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b060eced368fd80e1a40e360fbcc255e4add6cab54a84c81bcc89a83ca2b18e2"
+        }
       }
     },
     {
@@ -612,6 +822,20 @@
           "filename": "kaelen-outfit-011.webp"
         },
         "family": "SEASON"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7006a3be67d30438b86aa29028530c5b30651bd45f99f047cffa7bbb9cac01d1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9440f4434794b124342200f94a46e2c3249d030e3fb476d889e19a1d50a48527"
+        }
       }
     },
     {
@@ -650,6 +874,20 @@
           "filename": "kaelen-outfit-012.webp"
         },
         "family": "EVENING"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ac41ebf855b815c02005ce96df2323503ab283026f4506442934e3f11ff966db"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "67cb3b4c942c2a789ef28cf48c45effcf023c1f4c1125957b67ce9d5fa380d1c"
+        }
       }
     },
     {
@@ -688,6 +926,20 @@
           "filename": "kaelen-outfit-013.webp"
         },
         "family": "ACADEMY"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cc7c20cc8e7663458bb9d060b2a4942fd903f16de28eee6902a544377479baba"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bf5c340058dcb0b1fbd280fc5e5a8e30db22ade7b55d831c8554bd8005dbfe4a"
+        }
       }
     },
     {
@@ -726,6 +978,20 @@
           "filename": "kaelen-outfit-014.webp"
         },
         "family": "ADVENTURE"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "460149707309307c3ac3feba850425658e4aa0454d8c80e1643441724c6b1307"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c85720c60d2966056964179702702dbc16f0e78a37d6afecd28933f8e1cfeb59"
+        }
       }
     },
     {
@@ -764,6 +1030,20 @@
           "filename": "kaelen-outfit-015.webp"
         },
         "family": "HOME"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8b267555610faefd43eeebb5aa858c685b844b152c7589c229f1b5e34dfe2794"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "eaeed9425765039e3c75dae78df1ba2bc424b28b245a1d0f1efe7d879fe403d1"
+        }
       }
     },
     {
@@ -797,6 +1077,20 @@
         "metadataRecordRef": {
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-016.webp"
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5606d3566e884f73fe0ce28a69ff08128059838424d831fb2d8f4d101ff8812d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9e5391d8cf17851b3aabaa5ea5dceffb9a548a4007552b4fd22a5eb4a45d1d50"
         }
       }
     },
@@ -832,6 +1126,20 @@
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-017.webp"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b1cb6225a3f090b955fcc251a740b6f6081730f0c57d9eb794b8ef5dada34b8f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "486886d3cbee05bf571c9c9cc09e79fbf3d12e49b07468e6d8fbc4971cc2a6c4"
+        }
       }
     },
     {
@@ -865,6 +1173,20 @@
         "metadataRecordRef": {
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-018.webp"
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "25e4f3d0ba90929a364b00411f03dbbc627d65ce44f971db7cdf7186963c950e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3e545bdd8a20c7e3ded69bb53e6211f9f443b0f0e14a40d45201ef2754607007"
         }
       }
     },
@@ -900,6 +1222,20 @@
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-019.webp"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-024-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f5da7747d60c14699d60a3aee3495ddddc9c135aeaeac5308f16c69038f4d379"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-024-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bfb3a653b053f66f5bd5db21288f194366eb16fda80c87638fc26e47d4e8193a"
+        }
       }
     },
     {
@@ -933,6 +1269,20 @@
         "metadataRecordRef": {
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-020.webp"
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-025-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9f72f8a295e5a8230b0573dd40532f7c785b8a4e0bdba0ac1d84a19422d30baf"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-025-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2e4b70418ab78336d6c5f4e036f0faffcb1d22a82077aacd4ca3141bc3d4fc8e"
         }
       }
     },
@@ -968,6 +1318,20 @@
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-021.webp"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-026-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1120c08a59f2b2d35415bd3a63c4ca694f84575c1bea863f00fbec2630f8116a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-026-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e43077bee09eafbe4afd8590e0eb5bf269e9e35f7638ae9d71ce29b27f453970"
+        }
       }
     },
     {
@@ -1001,6 +1365,20 @@
         "metadataRecordRef": {
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-022.webp"
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-027-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0101d667ebe27cb7eb67acc982494c61612aaf6f59ec3b91a94c8b0de35899eb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-027-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "92700361d018fde25cc7e1a0da7260f00383b5d0dfc75eae6e4cb02c23d71f3e"
         }
       }
     },
@@ -1036,6 +1414,20 @@
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-023.webp"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-028-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4acd4533d3312647bc324e37cf33eafa6a635b135bab55f1c9d7a3b2dea206ac"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-028-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0e63a164ce05da8015507eee1d129fb673cda703a68bdd727303f34d9482fbe8"
+        }
       }
     },
     {
@@ -1070,6 +1462,20 @@
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-024.webp"
         }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-029-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6185e1bab8924ee23f0d9455458356b136111881e9dcee12056b3868a67b53b8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-029-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "734f7f4123207433442c867921f67c366d96d6441b081663f4a62e363e8a3e82"
+        }
       }
     },
     {
@@ -1103,6 +1509,20 @@
         "metadataRecordRef": {
           "file": "kaelen_image_metadata.json",
           "filename": "kaelen-outfit-025.webp"
+        }
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-030-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "097dabd24867be3f59901257cbbb648d5b6c394cc93e9cc33633c10c505945d4"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/kaelen/KAELEN-030-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "773be954f13bd10cd398899402770eb3ba06a9627a88cfaff9e3139882cbedf8"
         }
       }
     }

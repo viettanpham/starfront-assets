@@ -28,6 +28,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "710f309aa3891f0a165c305b3d3bf6b36e6ab478b78aa4231edbabde96f06d9a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "5bff0fd8b401daeb56892722d21b178ba38458fa3c065c97fc13cdb824479532"
+        }
       }
     },
     {
@@ -52,6 +66,20 @@
         "height": 1448,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "db5079b9c9eea6ca809c1071607af06cd1cffa8030f8d7539bb03b5ef116bcaa"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "72cd27d545bdb1d8a768224449473b0c47a3432796d5344425bbab4bf297f1ae"
+        }
       }
     },
     {
@@ -76,6 +104,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8333e576c12bd2c5799cbffe57c03fb8ad113e08b6939288d11725638052bb09"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "80b565d93a07fa9d4a0f1505692900f79111be4689702b802a5667dd1a3fcbdc"
+        }
       }
     },
     {
@@ -100,6 +142,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "52d81035c99d6a10d344fac78a6a466a3576f8e0908b9869f983967c870a6c98"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2d3c45f1cf3b436925e8f9fb5efdcff6211d2e7d7648f3faf0b2d2f5e606f18b"
+        }
       }
     },
     {
@@ -124,6 +180,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6c68306795d44a34a0b1bc465e0536e9c31f2d450905e98e66d1d4db00ed9355"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "eb02ead26b9cd286e34e6cfecf122b82b7419a1778a1f4024dccca8f917208b2"
+        }
       }
     },
     {
@@ -148,6 +218,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6622d5b14950c52e41b46d529a1265a9c2c013ae5c8bbcf4d161e883e2904d32"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bb621db836b4bf31becd8995749ca3fe00eb6af7a5996fa47ae63cfe870791a8"
+        }
       }
     },
     {
@@ -172,6 +256,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c7d3cbfaa946d29007e0fafb2853b04cf0a0733b2b523964add97c0e9a5205ba"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "009d385a3c101de082ba2afbceca5636a6e4244f0372a7a1c750a4cbd0f9b3cf"
+        }
       }
     },
     {
@@ -196,6 +294,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ec141b86931926b00831f21e430dfd5719e784f480abb1644a7a6768f7f43f3a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bd41480bfd11fa6c023c6890bba47220e3074e64dfd89371a50a505878e4fd7e"
+        }
       }
     },
     {
@@ -220,6 +332,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b090decdd4748246a99e5d899759d984f8f2d2be31f29a1e1b682621b30e2d39"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "fa30b619a36ad2f0f3f0b27963afa4355021d0d19da7909ef6d3defcefcac7b1"
+        }
       }
     },
     {
@@ -244,6 +370,20 @@
         "height": 1402,
         "format": "WebP",
         "status": "APPROVED"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f8ee0291f235c785e89b7dcb8b7df4ce47115b8ce4dbad4da41ae19c6d30d66f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/victor/victor-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b06808ac4bbbb300c4bdb2154923dcaa154217bb64f42d8c296bbb0a1d9e88fa"
+        }
       }
     }
   ]

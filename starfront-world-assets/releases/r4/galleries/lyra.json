@@ -50,6 +50,20 @@
         "outfitFamilySecondary": [
           "TACTICAL"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3c14e68bc8630e3c5a1bbbf2c761be634a9ab6545bd12addcfd133c49edd102c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8c053a26b39e758f6f2bf1dedbdbf040af5e0d3eaabdc592339d4bc57d4568b5"
+        }
       }
     },
     {
@@ -84,6 +98,20 @@
         },
         "outfitFamilyPrimary": "FLIGHT",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "18b5246fad1812c91675287e2949b35a2c5df725b73a90cf0c2410f875e1d519"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "fcfb4e4222a5a1dea8ef2ff745500c431bb3acfd4f7aead66ef346d1b0df9eb8"
+        }
       }
     },
     {
@@ -120,6 +148,20 @@
         "outfitFamilySecondary": [
           "FLIGHT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c6f2a794c2e9183c5a0fd181b5fa262e164e960977ba5e9eb6999464a89183f8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "873d4f8270f21c5cd8caab499b6d404ee492aa70b7ae0a26a76e861155122e71"
+        }
       }
     },
     {
@@ -156,6 +198,20 @@
         "outfitFamilySecondary": [
           "PROFESSION"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "64b8e11708f1d8884e61f286acf83b6e15dfce1107a83fe4f04424a9bad8a65e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9f5a8bce3a49b2205c3502a23aa82481e7e9b93fb3c8eeea38d8611c9ea880e4"
+        }
       }
     },
     {
@@ -192,6 +248,20 @@
         "outfitFamilySecondary": [
           "BUSINESS"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "16b72165ba8961d44f850f15603595097bd640c69f83e814e494f63452304e51"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d88b9d06271b529affcd363ffbe65e6465dd6034c3473bfcea8f8c1a6f5e0662"
+        }
       }
     },
     {
@@ -228,6 +298,20 @@
         "outfitFamilySecondary": [
           "CEREMONY"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-uniform-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0b26cc0ac3cb3d97edfd2269de0185032b80feb2b4b96cae68773c2a851f789e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-uniform-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ba14ec326de17083cd63d672c97550e3398c413ac1e36e295670048b042c78a4"
+        }
       }
     },
     {
@@ -264,6 +348,20 @@
         "outfitFamilySecondary": [
           "TACTICAL"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-uniform-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0c6c65984f9abe595e2aa0dcafb2c9685f8c1a8568524e166c58113690443d3c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-uniform-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f1cb1b22bc933716651a4f15fd0fe9859dcd507579eb59af113a0b085b2f9806"
+        }
       }
     },
     {
@@ -298,6 +396,20 @@
         },
         "outfitFamilyPrimary": "HOME",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-pilot-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "40827103a25934c923e4fbba25df5d1678e23c1d14d54f39b6ab43ecdff64708"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-pilot-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7d31357bf90ed099fc9c26a7d4de69e08007d7add810e466b85f9cbfb60a01bc"
+        }
       }
     },
     {
@@ -334,6 +446,20 @@
         "outfitFamilySecondary": [
           "CEREMONY"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "645fce9c9f4b4386f0a3552429af4b57cfefea981e809f2f4a30a03b30e10e97"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "601ff56bc58032cfd57a5dcf5274af948b4f9e095c8f6abfc65b8559d78e5645"
+        }
       }
     },
     {
@@ -368,6 +494,20 @@
         },
         "outfitFamilyPrimary": "HOME",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-casual-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d65d852603faff2baac3c0fb182e158d736a9ce319e1761311431fc93065da9b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-casual-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "672b2bb4e36b1d8d8b5035bf5fe6da03d9afeedf2184acf0dd0ecc75189ee29f"
+        }
       }
     },
     {
@@ -404,6 +544,20 @@
         "outfitFamilySecondary": [
           "EXPERIMENT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e1a8bbfe9cd3df6f08273c80e58fa5cb235d84cf394e238b79da0d3b04ebded6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "42942ce9489ebd5e91b24e4b2bb59cb60d28b3b0058ffad47074d7228e13f7bf"
+        }
       }
     },
     {
@@ -440,6 +594,20 @@
         "outfitFamilySecondary": [
           "FLIGHT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3bcee32bdc728c36137779d035c1d0bbbcfed2175d1e0f1274d9e7056ab49493"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d597425a47956097ba1678bef7ee0219b5eaf01284f54ca1f3fe445b48360945"
+        }
       }
     },
     {
@@ -486,6 +654,20 @@
         "outfitFamilySecondary": [
           "LEISURE_FUN"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "515fefec83c257b1ebafc17d101d187909457d3b90664e03942434eec1359553"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a33e62da9bf5f28c0b6a4990bc66c7db4d3a02bac7b75005339588b774c7e6be"
+        }
       }
     },
     {
@@ -532,6 +714,20 @@
         "outfitFamilySecondary": [
           "PROFESSION"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e9dca9e5345e32dfb51099ed1863a8720978a179ea156618b4c540f116e0389d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "aab3787df5b4fa01af0b37f7aa4e0df078ddecfce7fc4823d997b9413013d83d"
+        }
       }
     },
     {
@@ -566,6 +762,20 @@
         },
         "outfitFamilyPrimary": "EVENING",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7aa4ae8274822255dab7ddb643da678d091d1eee14da8b317735c8463c25fb36"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "5e051a1e62cd4ebb13792d5e7ea483e216d00f5944409f4fff7170f51a3b41f2"
+        }
       }
     },
     {
@@ -602,6 +812,20 @@
         "outfitFamilySecondary": [
           "MEETING_EVENT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "28d1c38fa8d5d0e1998a742537ff1e5386c67accdd88bd955084a35d2a4f200f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d9f0f6e1cac028a57f3269d115eb6e1dd4bb721ca439ff911335e8554ef822a9"
+        }
       }
     },
     {
@@ -638,6 +862,20 @@
         "outfitFamilySecondary": [
           "OFFICER"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4ef6be734d23a48e5e913bf8f4900558fe938456f5ca9170a282b75d6896f044"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "901f3c116be12f62dd2571ead029231b37ae04010c9e2467662a549094bbaafa"
+        }
       }
     },
     {
@@ -672,6 +910,20 @@
         },
         "outfitFamilyPrimary": "ACADEMY",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5451c8d982e78988bfecdca323600a0e03c5d9ab2662b2887077cded3acbe56c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "aa6919b65fe0c3a8086eb5b15be3ba5476e139946acbca2e85e7d7d06e9cca5f"
+        }
       }
     },
     {
@@ -706,6 +958,20 @@
         },
         "outfitFamilyPrimary": "BUSINESS",
         "outfitFamilySecondary": []
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d7acd9acf11ea08a49fcd0b66bb9a262c775072348f585eff24b179b786ace00"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a6e134adaa507a15c4e7ca4676f9f1690a16878e72e0a584db487e3c553d6e3d"
+        }
       }
     },
     {
@@ -752,6 +1018,20 @@
         "outfitFamilySecondary": [
           "ADVENTURE"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8ba362a681b140fc6cbeb573e08c3b70ec78c033dbc7d5bbbceba3bbf821b890"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9f7839bdafcb5969593a4d8d50cdd6141443d96cc916d25d4f1b7235d4d9a5c6"
+        }
       }
     },
     {
@@ -792,6 +1072,20 @@
         "outfitFamilySecondary": [
           "LEISURE_FUN"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "154f9f64037c555a30c62f9595917046f534c055a6679ef16c20519be9ec555b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "58042cfc2ab90ff913b41e37f15f4cda41509e3eebc7b1c1dddc0f620544f3bb"
+        }
       }
     },
     {
@@ -832,6 +1126,20 @@
         "outfitFamilySecondary": [
           "SPORT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e3a48ec1c4ccc45cee6febee3819c8f0759a69b9b82763bf3e22a386a5a9a9b4"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9ff2a5f380ceb8ac4eebd5cad0dd8adb93e64604647b86d5a0a3ae84122e83a7"
+        }
       }
     },
     {
@@ -872,6 +1180,20 @@
         "outfitFamilySecondary": [
           "SPORT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c2c9a70f9aa4ba75796dadbbf44f548e3cc3ecada1d2fb8de7f2bd1f4e3c1b3a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6fba9d4a94e2914b44fbef9dce6e6aa943b70bf8d88a2e88c48d713dbfe5393b"
+        }
       }
     },
     {
@@ -912,6 +1234,20 @@
         "outfitFamilySecondary": [
           "CASUAL"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "db64d8437575659f17391ed43e4ab3f13d509ea05f3961f5ff7ebd2e1b7b8ca4"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2f0de2bc6f01f7c3e1398ceb2f517d3cd6214c33e9fb9adf9fa7af548f8fb63d"
+        }
       }
     },
     {
@@ -952,6 +1288,20 @@
         "outfitFamilySecondary": [
           "EVENING"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4835d19c76818fde5ffaab64623695042534eface8d96403d6459aa16d5cb60e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "20e2d363c94224a7b79777216e178fef1c17e8fd8a5adff74f4a5e9754c3631d"
+        }
       }
     },
     {
@@ -991,6 +1341,20 @@
         "outfitFamilySecondary": [
           "LEISURE_FUN"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "0f4689163ea869b2d71b3b91b47688c7c126dac2c0dc0f8f764db47d2684a1ed"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "23c876866cc0116e213a7e4c1c0e8e2e0aa4eed5ec1b97a4ff6621f62e0763fa"
+        }
       }
     },
     {
@@ -1030,6 +1394,20 @@
         "outfitFamilySecondary": [
           "LEISURE_FUN"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f82dd91d135666b06eb5df4465ed881517a1386b740c6815743cfb074db2bbbf"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c34c21c29507182d48001ebfe3ca095855afdf5ed3e2ed4a40d9d52655315335"
+        }
       }
     },
     {
@@ -1069,6 +1447,20 @@
         "outfitFamilySecondary": [
           "EXPERIMENT"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "aeffd1848de8c3ac97d8c2253180ff819b9244f59d9780f0e6cb49956f674496"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "fa76ee502373d4a36ca7f9bc005c1e9fb4e09b78e3cb859d4ab332b2a8f39caa"
+        }
       }
     },
     {
@@ -1109,6 +1501,20 @@
           "HOLIDAY",
           "EVENING"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e0a1b258142cce3b5544c7bcf41dc8a7d1eccc6d36cd1f4f85e62720f6b43409"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "be6b26427fa0851e7132da50ce1369b89ea7a61c7990d4aa40c23337b060d589"
+        }
       }
     },
     {
@@ -1148,6 +1554,20 @@
         "outfitFamilySecondary": [
           "PROFESSION"
         ]
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7542bfb484833d632475be300a8ec2b421dad598ce7e480659d259710091c8f7"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/lyra/lyra-outfit-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "34d0eac35b403a770075be58d745f5d18ba70c06b71173eda178ba081d54f6cd"
+        }
       }
     }
   ]

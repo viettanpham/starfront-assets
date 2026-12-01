@@ -29,6 +29,20 @@
           "gallery"
         ],
         "sha256": "6471a942dcab6f7d07f83b814ce5383d25afad9a3e9f54d47cbefa04c827e207"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-activity-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e9ed54bb950c50d122aaa59da06e72623cbc4f5ca1fb4933ebd4bae6631540df"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-activity-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ed08281412c9fc18720ab51ff77bb19a0b62517b9bbc90c6ba5560f254c9d668"
+        }
       }
     },
     {
@@ -54,6 +68,20 @@
           "gallery"
         ],
         "sha256": "cc301d0ff596c4563cc6178cb154cd4bedf26e1b8815c13d03e7fc49753825ae"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-casual-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "78300ecef4cd96e4b87644a8ac33294a68bfe8618e4e93fe0fb7d3aacbc5b1e0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-casual-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c5f34bfe8791efde93c5a42f4c38af15a555835092fe23129d7ac4c87216f99d"
+        }
       }
     },
     {
@@ -83,6 +111,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "Previous approved original archived; new image approved by user 2026-10-24"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d2248545f3aeab6a61d949fe37dfe82bda16495a1d1ecdce49ef59b4b69aa495"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c35a4379144214da0a0077da6c06170ca5add9b7de7211b7e5741a59c8b4c265"
+        }
       }
     },
     {
@@ -108,6 +150,20 @@
           "gallery"
         ],
         "sha256": "443953cffe133c4bdd531eefb90f5dff7aeac5cc091331fa95a7647ca065f630"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ea268f40fc561b4298d23a25f24efe7528362bb7dadc516fa4de410e766fbe83"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b1a085584e88e7e012ab4c0e9fbee4e45211a150df1a8aa2a1fec8ee185d3028"
+        }
       }
     },
     {
@@ -133,6 +189,20 @@
           "gallery"
         ],
         "sha256": "829852c62bc98e1f18c20b2a41923f5cccf05c77c0a72d85510212f8eca71f5a"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-event-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b871702ed89c40f4db3e74fec03c69c5490fded56cbba27e5af8c21347563e8f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-event-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e70d1abe49ea215be6221425b6b4f11dd4ea0f2f177ad04f4b7b27ce6516763c"
+        }
       }
     },
     {
@@ -160,6 +230,20 @@
           "gallery"
         ],
         "sha256": "77a5d00d66aeed9014c60cafa7a528e38826b0dce35c836ef2776c18f846c495"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a06df734415ee24dc618956e4be47e4706e9e811662b4f5e3183586cea66f2c8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "045e9fbc4b4840d1f03c93a3aaf32298663e5ca403640f5b3df965f29d2ea466"
+        }
       }
     },
     {
@@ -185,6 +269,20 @@
           "gallery"
         ],
         "sha256": "e8439a87904127649e9bb72b6eb41c53d21176f83f0f1b885f2dc05bafa2bc11"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ba38f69e072c1f3a0f0c1d04e46bee64d05c8a289b92958ee6f5f8b77c99fde6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ddf18ba89bff51b6cd6c62e5b27439b9c2c860e5627dfd516413967ff5012b9e"
+        }
       }
     },
     {
@@ -210,6 +308,20 @@
           "gallery"
         ],
         "sha256": "946fdf23df59e89159f51dc29bfd46376c6a353f14e6b6686749e8c126718386"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-story-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "082a080d87bc85e68f5ab5ff6195ebad1e22c72bf9ef9a948acc12081d50f600"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-story-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "361a3dfedf1a7068c7dc0842d7c69c71b460d031baf5dd730d5cceb0521ad88b"
+        }
       }
     },
     {
@@ -235,6 +347,20 @@
           "gallery"
         ],
         "sha256": "7da69f7960252c924ee78b258131b2543e384eb09cbb62797cbd04a9f5f033a0"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-uniform-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6bb10c56cd54ccf5e9f0114190122ed289e8f9eb1edf4d98cbf9040ce82c91a8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-uniform-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "8e61df40fc399d41da7357a7c63d171f947620dccef425753065beee4da383fd"
+        }
       }
     },
     {
@@ -263,6 +389,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "5098e803f37ca7555a0f4439608415809d146dca8d2196780f669882583a6a08"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b40284da6e302adbd666727ce8cd16e97c342e3084c4df98c724b0f4b6dd611e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "667d8c725d8ae5c8ea9ae8382deec41e6841a7bc146594181d0156ef1909c6cf"
+        }
       }
     },
     {
@@ -291,6 +431,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "2c725f77bd2918f9a6d9cb9426246068d03ef126466b838291e6b2788e4b918d"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ceac9d209704a76a26433e998fe5c49bfa3171d657a796fd8f82627b1bed5bf6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d7dae7952a9e689b40e2b953f2055feaa1c03c09de273f1748a94e9e10ab8bd7"
+        }
       }
     },
     {
@@ -319,6 +473,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "b92d4d7e1439c8a71f91bc1f4512a205c7eda71c16f36af8de956aad8b8311e6"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8d1806a867c4954db07fbc06b498944ed47244067bbee58c11928b241d3f4f91"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "96f6cc894504fb29c222e19b38332c28722a934662d6a2ea59245b20d839d1df"
+        }
       }
     },
     {
@@ -347,6 +515,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "9d5f860c9fc96176d51a7d58aa6a4be541b1990005874b3ef14833f5818205ac"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "da52910821f8f742fae83bf17cbbb52ab726015c7638dc1eaecbc1d40c820b6d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "514968e28f15d99bc308ce58d1e4795bc4164464d9e0dff25103ee3af0327383"
+        }
       }
     },
     {
@@ -378,6 +560,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "User approved 2026-10-24; earlier original archived in R3 ZIP"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e1342a9f6a5df9d3c75dafcffbb61c5850712479ae4ae86d7b1ad66553e8c7b8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0afcde55873312cb37f94ce4161314fc545d0f00de30be6e74117197447dcb63"
+        }
       }
     },
     {
@@ -409,6 +605,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "Previous approved original archived; new image approved by user 2026-10-24"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c8cb1ea5be4004d2b61e61500c9b8a4f308e1098b97e28c735d1c4ad420696a1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b865a80700b4fbe88305d98c801d480d0e1f6f520d8db6fd980bc0d1b17d65cb"
+        }
       }
     },
     {
@@ -440,6 +650,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "User approved 2026-10-24; earlier original archived in R3 ZIP"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cfa47936be3a60efbc23ece13d314e1d25f94c52edf851739b6b72fdbcc075f5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6f3d1c371fa0dd6768decac1a4628f7de615e069fd0820c7e2e7a3f02f0cb9c9"
+        }
       }
     },
     {
@@ -468,6 +692,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "704c1b9d1f75bec7a0db76d87bb08f19c6d4e17652cd8237b9d1f6e287a15b71"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ab3af79fd6e9572e10ef8516ed7c86a437d6c95bc29fe05e92dbd61955dc9c9b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "aca22d8aec4e0bf2670798eb5bc042ac817db144f853399f536a65f58689719f"
+        }
       }
     },
     {
@@ -499,6 +737,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "User approved 2026-10-24; earlier original archived in R3 ZIP"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a0b78e4566bef5bfa179909cd1193bea5c700489b7de885d87544b96850a8317"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b5cbecc9ec43d3c301884eeff3357c818086b610b0d03a96a296b54d63a70b39"
+        }
       }
     },
     {
@@ -527,6 +779,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "f16db946b4e0c1c464703eafd2e0f169503bff05ecfd12cad5968584eb246839"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "112752f1b5d52909086053631c3a0ced578ee75f93525647fcd5317aaef62a7f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e1aff95a570d362edfc8eefa1e656273c64b1c3667948323f81f8e9db9ec2213"
+        }
       }
     },
     {
@@ -558,6 +824,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "Previous approved original archived; new image approved by user 2026-10-24"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "40bc30f5ae7960f6c84b1e5c5e27000e0f5ab25938a9867c0aca76a13dac805e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4ebb73ffa8b1c2aec885e144eff26d96981e0d8a8f0370c86ad8841cf24e8a38"
+        }
       }
     },
     {
@@ -589,6 +869,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "Previous approved original archived; new image approved by user 2026-10-24"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cab790731e1cc076729b797df8cf5fcb6c0677dfcc2a358b38fb44a56ce581e8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "19deed80eaa347ab90e986482764683a7855791b81c72206c95bd64e74f659fd"
+        }
       }
     },
     {
@@ -617,6 +911,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "3f682fff2d4bcebc3e3c19fbf560873462329f3ff3843b8de7dc3c37c894b27a"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4562a3738d3b41595182d325b41563c7e20e1b06ef6082b7dc000e92965e592d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "de5dc74b77fd9b6727e280af9a77965daff4d25efb5b038afefead4a915e45a1"
+        }
       }
     },
     {
@@ -645,6 +953,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "b178ab989660d52f74c140bb077d863098adb8017faace0fea086d98ff9af6f7"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "fb10190640bafbb1b46ec625d0cea6ca7dd3619195cb37bc24669d6d9e500384"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0859706cdf9a7975d4977933762e95d8239267abf2dfc8411057f3563af59a96"
+        }
       }
     },
     {
@@ -673,6 +995,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "86f03df5c486bcd25e6caaadc6f903b88a27100179873f43efca68611e6556f6"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5ad09677d6a35d2cd08a07caf07dc73807dbb908bcc069786915e34ef09a4407"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e39d6a06fd4035cd9c62ba728632410fa94b68498d06db1981b13e75921e78c2"
+        }
       }
     },
     {
@@ -701,6 +1037,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "e087561187872304101bdb57f9b65d75ca97371717afd54388865a59f00bcbe6"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1d3e64cc62e81ae22d14240b8eaa8f4bd21bfc84eee351451801c39094111a7d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e1c1ad27eaa638ad3399b9db187d15c8de6b74c9fa5b8b4e72e33135c23a543f"
+        }
       }
     },
     {
@@ -729,6 +1079,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "777c1b106fb9bd1e23cc037cfeb00cd1c9445985797398e15c88927c55c1d8f4"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b4b34acecc3c80727ce276f67027bb99f381410b3e7ec9bea44ce608bbe62f06"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "afb6f3fd6c1ad726eb598d5ab99273cb48456dea8c31ba3c555c9d21f1f8e365"
+        }
       }
     },
     {
@@ -757,6 +1121,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "502ef499d8284b7e2223e66bb68c219a740dcb2b753320fd582de2f8bc637b83"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2eda489369d83e98b6352f8eec49624a75ffd272bd7a0c59fff87de0de5e5a4d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ec9b9e0438a38b28f8f238b4a5f51d9e82a4a64a9b3310113013893e00548493"
+        }
       }
     },
     {
@@ -788,6 +1166,20 @@
         "approval": "APPROVED",
         "updatedAt": "2026-10-24",
         "replacementHistory": "User approved 2026-10-24; earlier original archived in R3 ZIP"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "200dfe0ca7a6968640c4f8a1317ba38d95cc29bde71d6a9be017ab34958aa346"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0f50430bb7d7904e8623486d6c3f34891ac474a0bcb1bd1e221092dfeff92d45"
+        }
       }
     },
     {
@@ -816,6 +1208,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "b8a856289a7124674618ec4164c310f2ccd09d1237469bc596acc8b4e154c45d"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1c5b8dc8ee601d1f4e731e843910bdfe8815ece7fd83e4a7af5b5f3c608508b8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cb59ef4e82bbeead70fbce5b13e140b21c317c97f7782b351ab789d909e42d6c"
+        }
       }
     },
     {
@@ -844,6 +1250,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "8147fa803a955c930d7014540bccec8771f613190e9064834ea373854159180c"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f7e8687ec14af7cd57bed9aa9056b6f0f40d67a5c8de593c07eb0c4bfa72320d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "44e94902120db07d97d95616fcc2038aa70d825ffc32e8f7eebcd9317609f274"
+        }
       }
     },
     {
@@ -872,6 +1292,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "dba56f93c78967f825a50fe1b12a83d2ca6f4d34da2b209144d2421caf838acf"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9272a866515e0e19e04166485698d6ca22bc442fcdcd94b3a0ae457d74a3016e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cdc3cacd6598f9e3097681b6356f1e9bab4702410a5f261a1de1503464363b62"
+        }
       }
     },
     {
@@ -900,6 +1334,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "73a659aba327b67e37f2eeef66251cbd633807e2329c2bc6edc0229849b53a4b"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "6e6c3d63c45d41d9d0b8b788b57fd8a7ea153bb999623920c66f5cccd7714268"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "13aaf888523286f29d6226ebd215aa20e911c70d73d255f27c5cb9bc2c232b31"
+        }
       }
     },
     {
@@ -928,6 +1376,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "444c995a600af6dad155c3fe7925a90b5539e3bab11ffc7078f4839c490a9e31"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-024-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8847f5debad1bfa729e4d78227b235c9950f848776ec1ececb21f8770ba98521"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-024-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c5900a511cca4d51752475742bd0f3e5f207a14954539e816ef5459a6dc5de16"
+        }
       }
     },
     {
@@ -956,6 +1418,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "f8e93371f65eb961829cfc02fbaa037103c54f363acaf3f9a06a8594d293670e"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-025-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "cf1353d68e0ede940d9df3a52aaf7beb08e3711e176f20a6c901a808c5650ce5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-025-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "08106fce350536763e2d9ed3f12ffd5843d1440920bfb154855510c2761ce252"
+        }
       }
     },
     {
@@ -984,6 +1460,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "393157353464efcbd0e9add40ff07f7125f4354aa133f7239ae9616f31d5e2bf"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-026-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9d931d6ad10dcc876a0ae5d0aa481d1a7a3727ab9e7ffef93e79b116ecadc37d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-026-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e03b17cf85c2a0278d07930a0e3fb8e02d58850e1798ab7856df47439ba22513"
+        }
       }
     },
     {
@@ -1012,6 +1502,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "1ed56cfe5bd95aa8e7516d0c990a2f638801f77516ce7c500529df821c2784c8"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-027-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1f9cf4945070292b3e396006c7a58ac5414c3bc2fe3874a06cb5a88a23c4fa23"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-027-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2207831d5a0ad32430817e5d0b57f9257b8d9f7569807938da2ae04d0fdae21f"
+        }
       }
     },
     {
@@ -1040,6 +1544,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "9205ae34c0ede63ba2ae0eeb214e667749bc123bac90301a1af16cb512ccc75d"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-028-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2f68ef96daa4e19d00005a03534335e8e068097971650ea61635663aec9d9fc0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-028-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "913e9fdb7c8755cd1c3d47f61b16a0db0804daaec63c36aee049d0278ca073ea"
+        }
       }
     },
     {
@@ -1068,6 +1586,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "aac036c182e0e82af9998a93dbc50169cb1a59b1139412f55eca944806bcf337"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-029-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "64887282d9a96c12895db7a55151e776ecd66802262309e0869f5236e5b4deb1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-029-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "628ad5d79ddd99bf4af8c6721f62faefa0db67f86564793cabb6af5aab95710d"
+        }
       }
     },
     {
@@ -1096,6 +1628,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "eb5a140379cfa5f5359c231b0f342cbe6fbd966cbcbb77ca733843d3b0c9716f"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-030-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8d575cfba4eeb55776ea70c8b665b13ff908aafda8e364170766f89a2902da12"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-030-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "65e668285d82100bda955e92477344f8d84c6c5800c3282d742ce2245a997257"
+        }
       }
     },
     {
@@ -1124,6 +1670,20 @@
         ],
         "storyChapterRefs": [],
         "sha256": "7ea8bafebc5bcbcad33d5e092120ef109a3a49fe68581a1be031ad7ecf86a806"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-031-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "7f9b0cd9cb2af3ec5c2a5c2c127c92999a09915270799d30a69ef48b5efc0a56"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-031-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7c6c9074953342fb9f53898659697e1d0e4479f10ad57e6ff5325696f0c8c989"
+        }
       }
     },
     {
@@ -1154,6 +1714,20 @@
           3
         ],
         "sha256": "d2549478e96826577a71c33143c758aa4ac83eeccf8b519ba201bea87868d586"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-032-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "543f1ffef20edc9b81bd570263f57a644313ebd608300e68ddef3bb8b2c29713"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-032-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "177253797e2ddf6b3f4c2ca93a7728772a5d0f218119253023a8c8b389a9f340"
+        }
       }
     },
     {
@@ -1185,6 +1759,20 @@
           6
         ],
         "sha256": "996076a7ede779a7b9d4aee7420332608e0c434f7621bca836654b319ef348f9"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-033-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "79ee0dd451bd67775c6768891131e6b64c8f82bdbf69622dae63f8e2785af443"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/valentine/valentine-outfit-033-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "687e2a255aea2ba5bc2928d82097483422e5dbc34b41320372fe762aa648d01a"
+        }
       }
     }
   ]

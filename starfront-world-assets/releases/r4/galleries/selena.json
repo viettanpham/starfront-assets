@@ -37,6 +37,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "1dabda2d381870b0e5bea444ba2cbcacf90052d852499eb883237dc40f190740"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "742a8d5a50668eec6809d3b4ae814db23ac144baf7231f207ac2351d5fcd2163"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "410b9a374fb59ea0c99c27f2d5b24eca82b450e2bced63ecfc674ef654bff1e3"
+        }
       }
     },
     {
@@ -70,6 +84,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "bf8d2c13cc6607cfd2e0847d69872b20fec820bd03cd0de4ce895871db8437fb"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "37eacc170fb7ebca4258e8120907539f91e9db041aee978212644b0416f654c7"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "285a2ebf9bbca8ff8f29c36cc156905401e6bb77132f43162287dc00f516a0d5"
+        }
       }
     },
     {
@@ -103,6 +131,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "1e37e8e04ac1bc5321e8862932ed9c08e91065ecab25f4517f67df7f2528613d"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "00a924ea20f34daaca1c0d9bac77bbdf2789792c84f859ce3920e59a50465254"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3d3e9872573dbd89970226527e577cd33674ca44d4b11595184e6e29fde171b2"
+        }
       }
     },
     {
@@ -137,6 +179,20 @@
         "approvedOn": "2026-10-25",
         "sha256": "1e949e4ae143bced00ec82f80eff4dd98ebe8b8e1960475e1a8bea893f7ea7fc",
         "revision": "USER_APPROVED_REPLACEMENT_20261025"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f1d9a5ae55789ad3882eb91666dfbd0faab43ddcb9a34f3b253f83c446958f4c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cea3ea687112a3955374cbae3ad24b2688357836fdc96f20430f3bbd5c76de80"
+        }
       }
     },
     {
@@ -171,6 +227,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "428d4713f7b573bce0d5c35cbe5879ac6fc6975a09bb6991b560c42e1b7a7a56",
         "revision": "USER_APPROVED_REPLACEMENT_20261026"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "89a317db0e819861154d7933d4ee49ebaf965fab72e97355795d57727b9e8041"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "83a3db1b25d246a181fa308ebe406bac02dbc5060117ae4cb4528d502d316a77"
+        }
       }
     },
     {
@@ -204,6 +274,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "d56a6cb2a5af947e6d4413ebc413bcd7e43569997cbc54451deccc716cc8cfdb"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4d1565e867946d48700fb1ce744ad219131deda860342d12eec8f2c740535783"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b8cc7592aa8d273891096f4faf634047fd4c9623004ac9404037ebb5d1048657"
+        }
       }
     },
     {
@@ -237,6 +321,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-26",
         "sha256": "b4443789dc3633c46e6f62f60762ca025d05282e15f3a4078f36aba182329fa7"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4716a1c060823608614e824c50069801c4f08ae519cfe80ec47d071262cada57"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bdbeacdb19b947d0ab94f7625b101ab2f94d2b362f8eb2339be68ef0abf0be7c"
+        }
       }
     },
     {
@@ -270,6 +368,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "ffb2a7cf326a60ccf0cb0d313307a754f3235d6262c386bf749c9acc4e1eb9a6"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1cb0896c2318566ca2908045dfb80a08c62099a72125fe9e6897d3525532ce9b"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c9972ae976c33224a133231df2de9270b0124f6ee80c631d6509c31af85c9427"
+        }
       }
     },
     {
@@ -303,6 +415,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "c7df5f34c8f97a2009abc013018da3b6e9088b9240cc0af4ce8399543f8e06e1"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "08a0d5e6bbfa826bb149308f338628ade4b0d2de694052ce6b8c14f332a623b5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a9084cfc10d45c707937004fda76bf2564c97a7a240d6ed1651db9b082113869"
+        }
       }
     },
     {
@@ -336,6 +462,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-22",
         "sha256": "f43134a67e68f567ee2e7c45a8a6675cbb675a925a032d789dcc66de369ae31a"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e0444151f403fb20fae4839fc4128499f974e86a41ae8d80b51505ab26276111"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "edf6cf84eec595b14a6513446c0dd1e094c33bc69f0a411a484fbf38a091e3bd"
+        }
       }
     },
     {
@@ -370,6 +510,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-25",
         "sha256": "a3921fbc7a199ed26a3db59b4e3504dc5007287303a56f15d3f6a1203e50b1c8"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1c783c4333cbd091482f4ed74906ad6ca9b593b379baae79ce7067665930882e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "032434a02d7665a6de4e3dda58ca27dce8e3ea535d6d210a3d04ae035ba6670b"
+        }
       }
     },
     {
@@ -405,6 +559,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "51935c55cb9db076109a643ae392dcaccc9cf1c54038a099a2735c9871dcd58b",
         "revision": "USER_APPROVED_RED_DRESS_FIRST_DIPLOMACY_REPLACEMENT_20261026"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "450e536f0a844740408db9c2b3823baa51a64519ab6c2ea303bd040708f98571"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "35745a4d342965c589e50311b7c9ac3366b7553d5284203bc489d6781f1595c2"
+        }
       }
     },
     {
@@ -439,6 +607,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "002eb50bef022892aef2e7dfca6d9cca919c362f1c5f6f185ebbdfd4ca2f0664"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9a842525b689396ff1603602c664782cd6eed18512f86abea2eda526da4835c9"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "43b303aa4916f7629c029bcda839366fa8dd3384275932fa4f0891c6494a2441"
+        }
       }
     },
     {
@@ -473,6 +655,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "4dc39ff0ec144b9d78ec303f6c62acefaee1d80690e7f92b3f11cea46ced90ee"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f9936404f472643273fdb812506969d6f0130f2a828476b36fe98baa675ef246"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4ff9b12b003b2619e99399f2bd74e79216b031dbeaa759ccde96b35d6389e670"
+        }
       }
     },
     {
@@ -507,6 +703,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "8ef546f0317a7681d97a765e031dcfd050a7585fd2b0d2ac14f38daf05d1f339"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "e78910d7ece947e2bd7eae380165e6bb2952a46797ecf3e6ff55c32a2563d648"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a525b3ccc8c93c643edf42cec023546020925828bb3246d73612ddc39b874ca1"
+        }
       }
     },
     {
@@ -541,6 +751,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "b6a0fbc67ddcb97dd9ab566848df7c030bb37300ce29389447a57b58e895bff3"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "64f3715aebdfb43ed2bec2a03432ab44cda50c7fa5ca46a0b8137b1aeade241d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cff2e8052389a423ba65f49007a94ce426923072c4372c51f52066978d771db9"
+        }
       }
     },
     {
@@ -575,6 +799,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "4e5a6beee8a1698ef024132ee9d565a8598106607136db378877f2d543549714"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "77155048b2aa878eae130cffed674a99e373f34bdf7835fb4b083468327de57f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "572aef1a82e857b7c6cb56b1ab22c9aa82b3798a6f7a5c16ff62eaa62b623a35"
+        }
       }
     },
     {
@@ -609,6 +847,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "011960c71b8fbf71886211afbdef9ddc9cab9c5a9273b22e1690c125a7cee446"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "50dcfc87280397803364b8667466b78239c4491a0f6d242da5ebe92755e132da"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1ec817499df6edab21dffae7e0c0de2f6d90d0556c2f91dabb04505e218e5217"
+        }
       }
     },
     {
@@ -643,6 +895,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-23",
         "sha256": "39033b33986d9484b2240e0217def0e69ad89e3abe68444e238fede7a2c23dfc"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "46011a931fd49da9dfad96a3d0d6c729b62887deace38f290dfd7706c6838653"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b0dc837764ffc055782ee235116114caab1629a8b058cdac6df59620a0ca61e7"
+        }
       }
     },
     {
@@ -677,6 +943,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-26",
         "sha256": "441e75547476877c106600bb8a782a4e52c07b8551dead34c394039188466089"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c3912936ee486b2451ccb78b17af5fb8394c05989c8c641fc59bac7e24441f0f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2f951dde376434bc60bfa5f041d8bc12579e6f052456995dc3607b5ba2c82fd1"
+        }
       }
     },
     {
@@ -710,6 +990,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-26",
         "sha256": "9c149488a0d0889bbaf3f3f87bb59802bd2a3f12d7281f548cfabbe1644ac912"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "64baba778bccf6c6db871015657ec2e77c02f76fedc482f725788ff3df15af00"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6b7c65adbd9ec8cff2a4a7b0d53f111a28ae5d5184a9a09bbeab7f510216aeee"
+        }
       }
     },
     {
@@ -743,6 +1037,20 @@
         "status": "APPROVED",
         "approvedOn": "2026-10-26",
         "sha256": "0a635ac2b80f8f42c0c341279514c6799311762fe9f307d8b79a98bd041b9183"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8bcc33bf9d38ad267839fcebe8a4b632d05c8ad534d9a6e085b09524ac6f7823"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "accd396939109e357a9182cf450f062f299f70f1273d6e631c004c51c0a3e5cf"
+        }
       }
     },
     {
@@ -777,6 +1085,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "981462a4871a040c4a884bc88fb7653922a6768c29cb81c2cced1f03a8a7515d",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b8bbfd530465a65b1d806eaf5813dc7a75376ffa21c1999cfbe06c2a3bfa8abb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7a65bc6fb63e164e2e93c6c49d49ffe57d59c37bfc12a7b3599acbdc526e2a3f"
+        }
       }
     },
     {
@@ -811,6 +1133,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "e3f74d00910c75f9d4c9feb75f7b542c4f2d671dc8d875fbaba4916b8625a271",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3cab6d3168a71edd6138be91bc3d2212ca0a013fba3b4cac991e341e4a44a6fc"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0e266ce1b64cba25dcf5bd79f65cc0932f4f9ff9e6b0a3031f07c54d2a9d4175"
+        }
       }
     },
     {
@@ -845,6 +1181,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "c3ddcb09d948f021a8fbbec23eaa32cfbe91a1c330e77a8ec8a024ea5cac18b2",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c7f548917c9d80cebacd5e2f21ee550c7130264dd5da6c39fe44aaa67f344bb5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4e696012eb08124c6348f89969e529c88feead69214acefe7c2fe4eb84e7286b"
+        }
       }
     },
     {
@@ -879,6 +1229,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "deb60ce7475d894864672fb5bf6e8b7cdaad9a44ca5f8aa0bef15fc1f40808ed",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c1ab7899be8dedbeca352c9c4db877acb96e2ed64627ebdf0a4fda4c92d5a687"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d3810a813b2e0beeafa1f9713659b9c7f3859a42af71b400b3102ac2651c96cd"
+        }
       }
     },
     {
@@ -913,6 +1277,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "bbfb7421ee4a098aa168ce01f6578c794603626dcebff415f2d807dc8c64ea6b",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2d5031a1b2abf2ac1b6bb7310f4687a325a5a77c7375f333535affbe411a0cb2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0054ecc0eb1478a5a4146e094ffbd2227411e6c519d57818f41f6129c3f4ef4d"
+        }
       }
     },
     {
@@ -947,6 +1325,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "15d093c11f54c6041fedbf0114cd3e1cf861fd243feb3eb5f61d8b6204c03d4c",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "73a3de5f9f8079ba878910870f16103c80593e13ce9ea65c943868a0a7cc6cdd"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "825e43a2ffa5abb99e69ed7dc436b269fbaac822d94ff82ee53d61bc7add1c68"
+        }
       }
     },
     {
@@ -981,6 +1373,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "5d3b6c071de149583cb200fe29b09fd9fadb962a3724b9f9b1e86a0fe415a1a6",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-024-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3b6cd3b6911af89293f1039b62082064dface2afa12eafc0f34df6c55f0e6a25"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-024-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2cdb2205a57a7e292db7955dbf3a2724b58faaccf7494f2d2200bf70b2bfbb06"
+        }
       }
     },
     {
@@ -1015,6 +1421,20 @@
         "approvedOn": "2026-10-26",
         "sha256": "82cce80a107c29aff51aa1cd77b1384f683fe2ea67cef78b76d14c154822c2fe",
         "artStyle": "STYLE_CINEMATIC_SEMI_REALISTIC_LUXURY_SCIFI"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-025-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "876bcb2a61e4326bacbbba98e0d91390cfaeb3e3e37d11d900eb7e0e650083d9"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/selena/selena-outfit-025-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "1476803431035368dedba3bdd409dc22731bf2ee0ad1714379a7405fc1156599"
+        }
       }
     }
   ]

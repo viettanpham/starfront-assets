@@ -40,6 +40,20 @@
         "user_approved_date": "2026-10-22",
         "size_bytes": 379184,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-fullbody.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-fullbody-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "631701c3b66ec4099cf094bb4f7c66e9103791c5eb1fc3c387ef627e19b0d52f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-fullbody-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "104589a44cfad37c23093221725ba69bca487783738b22f40ec59874bd41dbab"
+        }
       }
     },
     {
@@ -76,6 +90,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 466708,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-portrait.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-portrait-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9833261516072566022aa530bdc927757102ef5970cf7112fd4318db7fc5af2e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-portrait-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "96dd36b180dcb43f39aaf2f54630e9789553b4ccef386c37bd51847a0a766b32"
+        }
       }
     },
     {
@@ -112,6 +140,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 541154,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-combat.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-combat-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4eced9224314eac1d405427c472c65de1940a50f3a2200c0b1a218c9b2aaef93"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-combat-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ef2adfdf9d0eac096e96b8fcb4453679e8d851eb499edcfc19c69aa4ed6ea7e1"
+        }
       }
     },
     {
@@ -148,6 +190,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 509646,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-activity.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-activity-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c1b1067ec2a8c8983e7f34f839b77e5d1a6ec9e9f4dc020f64f1e954c59b6774"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-activity-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a94e49433013091ce4a5ce2f30fda11244418efddbde8792ae3e7d34a6e661e2"
+        }
       }
     },
     {
@@ -184,6 +240,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 556056,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-001.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-001-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8c1acb517514d782049993bfac33e717b52540118aeeab508f60e3eb9a69395c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-001-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "df5d7766f584c6eddd838bdf9e8163b6181f552d4756ad498ff2f18d5a280bca"
+        }
       }
     },
     {
@@ -220,6 +290,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 418626,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-006.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-006-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a93017d67b8d60ec7d65ee63530d3ccd8e788aec6084e73e2d6d2681d28655b0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-006-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0dd98816410aa80b538eccf3c49503277001dbcb2837eeda9e4671fcc723b61a"
+        }
       }
     },
     {
@@ -256,6 +340,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 559576,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-007.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-007-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d729c474c25460c02a46cd83de874807d10481b8160abf9b4e8f1f5d5f3e2ee2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-007-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "562d7396103f3439953a0b444c08391e13622bb4c340cc6cc7347df01dc10ca5"
+        }
       }
     },
     {
@@ -292,6 +390,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 462788,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-008.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-008-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c3107337205906a033edef6576061122831a043bd4be770bf529f85ce96333df"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-008-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9563e0ae97b20001e3fcc396ed7ef3fe4406091649bfc5deca32ee1b9a53f0f6"
+        }
       }
     },
     {
@@ -328,6 +440,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 535222,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-009.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-009-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5206418216c3bc62c2b7ac737a062457b3cc06ef949aa746130e7255101a774a"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-009-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bef0b6a5fd93580650d89c0941fda06b162a15bc4408b6fbd297cbb896b4c3a7"
+        }
       }
     },
     {
@@ -364,6 +490,20 @@
         "user_approved_date": "2026-10-23",
         "size_bytes": 527676,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-010.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-010-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "147915cda5ea090badc25cc2338ca879c35d9d32b27ba609c9cc8211a9466b29"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-010-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "e21bdee71d75b13b0c049304d212dd175c35210f847490966d04461037675b2c"
+        }
       }
     },
     {
@@ -401,6 +541,20 @@
         "source_original": "nữ_thần_fortuna_giữa_đô_thị_vũ_trụ.png",
         "size_bytes": 549864,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-011.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-011-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "75f80c44662bf900aafed3ca974192ecaefaa4bd33f67ad732d3ab37ac1ecf55"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-011-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "815d825bc0dce19124c19fe2194b7f3fcb0449c9506fbca245305cd7adfa6640"
+        }
       }
     },
     {
@@ -438,6 +592,20 @@
         "source_original": "quý_cô_tuyết_giữa_thành_phố_vũ_trụ.png",
         "size_bytes": 499764,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-012.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-012-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8ceca7046a6c9fa50d8d4d87999bee3af58241504ac386449a2a574aab8ea731"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-012-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "de89b63df29578daa6669f23f2f2f12ac5228ffbc232a2e86a22eebf5b6abfdf"
+        }
       }
     },
     {
@@ -475,6 +643,20 @@
         "source_original": "nữ_đô_đốc_giữa_hạm_đội_sao.png",
         "size_bytes": 548058,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-013.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-013-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "beefb13ddec328776bc5e26d0bbb11132819c3937d42c8fa5a51019c4a6c820f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-013-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "09670d67b999b4867c3ffe2eea087e53d3b334d8579d954809a673e1047c3f49"
+        }
       }
     },
     {
@@ -512,6 +694,20 @@
         "source_original": "dạ_tiệc_thiên_hà_trong_ánh_vàng.png",
         "size_bytes": 542286,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-014.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-014-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "63d3d567b8132f299ea334548ad51d38f3d1d3b6c71156fe472b7507e86c43b5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-014-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "0c137cde1698598aa3b9e1f787a50e069e1dd1cd1dedf4dbe3192932793f8d7b"
+        }
       }
     },
     {
@@ -549,6 +745,20 @@
         "source_original": "đặc_vụ_sao_vàng_trong_trạm_vũ_trụ.png",
         "size_bytes": 563308,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-015.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-015-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ebcad0240216cdfc939fe3d42f517e86f84f58f01e3c1924e864dd5b95ca44bf"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-015-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2cf0aa9b5a0f3bf7851a3038a6611021ce309f64525fb6ead788071eb1c90182"
+        }
       }
     },
     {
@@ -586,6 +796,20 @@
         "source_original": "quý_nữ_hoàng_hôn_cyberpunk.png",
         "size_bytes": 479570,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-016.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-016-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f673cebffe161fc8ae66e4799727a5951d051d6f28a72a20d415e1ddb14b69a7"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-016-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "658cefe997fe97b773e63b58881f357da5c10250b80ab78c781382725420e3c4"
+        }
       }
     },
     {
@@ -623,6 +847,20 @@
         "source_original": "nàng_thơ_trong_quán_cà_phê_kính_nắng_vàng.png",
         "size_bytes": 469402,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-017.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-017-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d4526fa88cc8bb3a1107d626c0e50db65510a41f151678672f879088f228a2be"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-017-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d94f9c471b6c6b4189a561c0ed28503c90004c6eb3597f52bb7959fbf5cc4545"
+        }
       }
     },
     {
@@ -660,6 +898,20 @@
         "source_original": "fortuna_trong_phòng_thí_nghiệm_vũ_trụ.png",
         "size_bytes": 608864,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-018.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-018-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "bce8e816682c455aa8e5318428e04e39d6b580f0adca9dd27f70cf7dc87ffd65"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-018-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f0ccd6746baa23a7b324665a567cec2d32b504e1ce8f75a8d686cceabfa89ab8"
+        }
       }
     },
     {
@@ -697,6 +949,20 @@
         "source_original": "nữ_bá_tước_bóng_đêm_dưới_mưa_neon.png",
         "size_bytes": 575998,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-019.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-019-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a3cee328606d01889bf3a09f7ecec3a275cfbb2b464ce4fc17d920fd308c510f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-019-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9ee2c5f6f8ea8364e585fc4245748d71770b00766e8721f33e15304ff7e4fe62"
+        }
       }
     },
     {
@@ -737,6 +1003,20 @@
         "type": "OUTFIT",
         "assetId": "fortuna-outfit-021",
         "size_bytes": 616428
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-021-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "b0723ebbd772296cfa159e0d31fc9eed94bf8f1423b40b778a3c7ac0c8610d9f"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-021-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "9cd4be08ae7927b76d514e2bb3e13ad092822ce60207be2474845324dbb810a7"
+        }
       }
     },
     {
@@ -773,6 +1053,20 @@
         "user_approved_date": "2026-10-24",
         "source_original": "nữ_chỉ_huy_giữa_những_vì_sao.png",
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-closeup.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-closeup-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "871c05644b54c63be7ca532ff244411a3f3eb3a668a133ea8eedc4cc9d252dcc"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-closeup-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ff5a830bdddadf9119a8b354869f011edf30b1433c3aca3458bfdbb96211d922"
+        }
       }
     },
     {
@@ -804,6 +1098,20 @@
         ],
         "size_bytes": 335922,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-002.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-002-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4a22af9f2b3a15d6738228dc5748decd9f833c219bc4ef846b3c6437daa97e64"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-002-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "66aa0001b1087e2eb0ac1e9d57421507dc81a6f7f337aba36e82e68c75dff459"
+        }
       }
     },
     {
@@ -835,6 +1143,20 @@
         ],
         "size_bytes": 390638,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-003.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-003-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "edde9bfa2320770b6a7dee90ae6ab48c3c47e0931b916c14a22540c3f025db1e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-003-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cbb8e56ac37c81fcb0180c17bf97a275512329df91e5df87b85d92ee4bc37046"
+        }
       }
     },
     {
@@ -866,6 +1188,20 @@
         ],
         "size_bytes": 312684,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-004.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-004-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "527b14b04292823203171c4a5a0c134126b421b8fb0bd4938afb5597b10aaff1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-004-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "82665954cd939dd398d98dcc367c693f3893eda434a4dd6aeb33248cd5760a7f"
+        }
       }
     },
     {
@@ -897,6 +1233,20 @@
         ],
         "size_bytes": 338320,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-005.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-005-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f25085f60c1530a2628b8614f23cdd0a2de7f443f15291897bdb9582aa999c7e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-005-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "f4250016adb592eeec50afc22dc5b16708e414192ef5b4c1c91efdd1767c1a96"
+        }
       }
     },
     {
@@ -928,6 +1278,20 @@
         ],
         "size_bytes": 321466,
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-020.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-020-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5f1fb5cb7da56c83b23e5830beab17e024e238a7a8a33d76f0657bec2d1a35ae"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-020-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "ca8e9e30b6fe3fe10280b26b935dc267bf7c0471fbf2541ae526890ac5aeadbe"
+        }
       }
     },
     {
@@ -965,6 +1329,20 @@
         "size_bytes": 369968,
         "library_path": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-022.webp",
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-022.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-022-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "ac5917cfe333af2153c3f0cbb996210a61b2ad748daf5b18cd2f15fbb99be164"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-022-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cf6fb6532a0fddf28bc1e6d9818dfa4191a2642ca297132b4fb0a8dbeb1c92f4"
+        }
       }
     },
     {
@@ -1001,6 +1379,20 @@
         "size_bytes": 502878,
         "library_path": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-023.webp",
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-023.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-023-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4f41ccf0691abdce7ff0fda937c590e7a8d7a4302eaed7e51d4999cc7416f299"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-023-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "28c778186d27f944b321f4fba69fad100712d7f1220b88167d58bc1c7d2076ed"
+        }
       }
     },
     {
@@ -1035,6 +1427,20 @@
         "public_url": "/images/fortuna-outfit-024.webp",
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-024.webp",
         "library_path": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-024.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-024-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "3b0497faf6632631218613351e8bafa6fbf6d09bb6385f291fcf9c5c4397abe2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-024-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "35e0964b40d51c975830bc8a0c38413f416467403ada6d660d06842d414c92af"
+        }
       }
     },
     {
@@ -1069,6 +1475,20 @@
         "public_url": "/images/fortuna-outfit-025.webp",
         "finalPath": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-025.webp",
         "library_path": "/STARFRONT_WORLD/PILOT/FORTUNA/FINAL_APPROVED_WEBP/fortuna-outfit-025.webp"
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-025-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "310feeed0b8acfe21b7ae75f31cf16c3f9e2633957868de036445f9fb4b53980"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/fortuna/fortuna-outfit-025-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "5dfee05cb09e0cc63948b43b24e6b2a706e5d4bcf5bb049c6244e0e67afa6758"
+        }
       }
     }
   ]

@@ -45,6 +45,20 @@
         ],
         "differentFrom": "Cùng họ đồng phục xanh–trắng với core khác; fullbody đứng yên và HUD một tay, khác combat vươn tay/chạy và activity cầm tablet cạnh console.",
         "doNotRepeat": "Không coi đồng phục xanh–trắng trong hangar và một tay HUD là outfit mới chỉ vì đổi góc/nền."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-01-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8e6d524ffc8476ecf9d27efc4cae2bc8a3cce63829592e92c531054ad183ebbb"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-01-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "539dc841fa06b20bce78b87309d9a652ce40e5403d0719ca372603031a75256f"
+        }
       }
     },
     {
@@ -84,6 +98,20 @@
         ],
         "differentFrom": "Cùng đồng phục core, khác ở crop chân dung và ánh mắt nhìn thẳng; không phải concept trang phục độc lập.",
         "doNotRepeat": "Không tạo thêm portrait đồng phục xanh–trắng với cùng đầu nghiêng/nụ cười nếu mục tiêu là biến thể hoạt động."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-02-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "d63aa4a45377bd0a85b398ba9404353237f28dc96497e03ad13f6f9dfd3483ee"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-02-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2a081af1ff80ffcadac70e31e1ef79c54c658e7744b5cc1ad96a29e76a0635d8"
+        }
       }
     },
     {
@@ -123,6 +151,20 @@
         ],
         "differentFrom": "Cùng uniform core, nổi bật bởi tay xòe vươn trước, tay liên lạc, chân gập và góc máy nghiêng.",
         "doNotRepeat": "Tránh lặp combo tay vươn HUD + tay sát tai + một chân gập và góc thấp nghiêng trong concept mới."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-03-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "9714cab57193a5ed9c324eb9dc86565eb49f288cc8168fa00fbb0f09caf49da9"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-03-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6961c9bd44579eb5d6ec1109ad09cd2208486d225d12f30eb804095f83cae264"
+        }
       }
     },
     {
@@ -175,6 +217,20 @@
         ],
         "differentFrom": "Thay ảnh cận mặt/HUD bằng khung giữa đùi lên; hành động thao tác tablet hữu hình và đài quan sát luồng tàu, không tạo dáng nhìn camera trong hangar.",
         "doNotRepeat": "Tránh lặp đồng phục xanh-trắng + đứng đọc tablet hai tay + cửa kính hành tinh/luồng tàu trong ảnh mới; giữ portrait làm face anchor."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-04-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a9f4b46423ed83c9dca18a78925d9c4ed912d55039f5774cf80a9e0e54794f57"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-04-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3f4a318afbd121d946cee6c3c52b33f7058689eb676b7b3d8f2be0328062bf88"
+        }
       }
     },
     {
@@ -214,6 +270,20 @@
         ],
         "differentFrom": "Khác fullbody ở tablet đen giữ trước ngực và tay kia chỉ console; khác closeup hiện hành ở fullbody/console lớn và không thao tác lịch bay trên tablet bằng hai tay.",
         "doNotRepeat": "Tránh thêm uniform xanh–trắng với tablet một tay/console cyan cùng hangar, nếu không có chức năng hoạt động mới."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-05-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "43e6d318d6b086d7b5572e96f4d174dd2951ab963902685e9d49f80b833fc799"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-05-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a6d0c71668c07532bc4835f8f2383a708ff5247b81857f030a989284ee11b551"
+        }
       }
     },
     {
@@ -263,6 +333,20 @@
         ],
         "differentFrom": "Thay hoàn toàn đồng phục sĩ quan/hologram/cảnh chỉ huy bằng tennis ngoài trời có chuyển động. Khác outfit010 ở thể thao thực tế, giày sneakers, vợt và sân thay vì mô phỏng bay.",
         "doNotRepeat": "Không lặp polo trắng/váy navy + backhand hai tay + rooftop tennis cho ảnh mới; tiếp tục đa dạng hoạt động/cắt may."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-06-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "817516093b183de65ad72bb3ff4315a5bf79ee093fac4450831edcda8a558790"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-06-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "7ccc5dd11a16148caa224e21e3f33fcee14ff683b078d6e045f49f9f46ba5de1"
+        }
       }
     },
     {
@@ -302,6 +386,20 @@
         ],
         "differentFrom": "Cùng motif uniform với core; khác ở blazer trắng chủ đạo và ôm hồ sơ trong sảnh banner. 009 là tím kèm tà dài và động tác chào.",
         "doNotRepeat": "Không chỉ đổi xanh thành trắng rồi giữ uniform/váy/tất/boots/hồ sơ cùng sảnh để gọi outfit khác."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-07-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1ecd71e6156cc590b4d9dbede1315e785e987d42fe7bf47b46fc26acae67a362"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-07-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "bdd37e1c28aa28bbaa66ab090bb5a78cd5e8015b0e21bb98f44850b7bbf72ac2"
+        }
       }
     },
     {
@@ -341,6 +439,20 @@
         ],
         "differentFrom": "Cùng thời trang đô thị có jacket/váy/tất; khác013 ở ly mang đi, góc trước và jacket xanh; khác015 ở phố hoàng hôn và palette sáng.",
         "doNotRepeat": "Tránh lặp ly takeaway + jacket trễ vai + váy navy/tất đùi trên phố hoàng hôn."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-08-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "4b850ad0369a847776c91b7a2baefd7d44517643e374d4ed4aeaa67e915aeac8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-08-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "6addfccd5cf6694e8a69d0381ade502d9adf7d38115a93184746c6fb11db516b"
+        }
       }
     },
     {
@@ -379,6 +491,20 @@
         ],
         "differentFrom": "Cùng family dạ hội dài/xẻ cao; khác012 ở navy–bạc, đứng cầm ly và đuôi váy sao,012 xanh emerald ngồi bắt chéo chân.",
         "doNotRepeat": "Tránh lặp dạ hội navy–bạc xẻ cao đứng cầm champagne trước hành tinh chỉ bằng đổi nền."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-09-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "1835620791be693cb305455a416037629703ba89f0c57a3b887773e0d12408d0"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-09-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d7861706df3432c0d11f0d3b83fae64a392fa74d0a4a8344122dd01598926dcd"
+        }
       }
     },
     {
@@ -418,6 +544,20 @@
         ],
         "differentFrom": "Cùng dạng ngồi thư giãn nhưng quần dài/robe và cốc trà trong cabin;020 bikini uống dừa ngoài biển,022 váy lavender chơi piano.",
         "doNotRepeat": "Tránh lặp bộ kem/quần dài, co gối trên sofa và nâng cốc trà trước cửa kính không gian."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-10-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "95d22c87aaed3fdd79113f98055f28a42f8f5c5ef6e619e53b312d000ae06e6d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-10-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "00cbb07814068b4550d2b62b81937f0b4888e3d4b391120afe71af3818b3f97d"
+        }
       }
     },
     {
@@ -457,6 +597,20 @@
         ],
         "differentFrom": "006 và008 cùng family/concept suit cam–ivory–charcoal được duyệt;006 giữ mũ và chạm tóc,008 tựa lan can.014 là váy pilot ngắn slate/coral.",
         "doNotRepeat": "Không gọi suit cam–ivory cầm mũ/chạm tai trong hangar là outfit mới;008 là same-outfit variant,007 hiện tại đã đổi business."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-11-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "09827cff6a21696c9e79f79ac425b09f29a59bae85407f39a5852234b3613e33"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-11-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "729b39b113d224f4913c28fd9b05b12a178c80e1a2a5d6d3ba16d0db26e7272d"
+        }
       }
     },
     {
@@ -506,6 +660,20 @@
         ],
         "differentFrom": "Thay hẳn suit cam-trắng, helmet và hangar bằng bộ công sở cùng tương tác họp; giữ nhận diện theo portrait/fullbody. 006 và 008 vẫn là hai biến thể suit cam đã duyệt.",
         "doNotRepeat": "Không lặp nguyên blazer xanh/blouse ivory/váy navy + cầm binder chỉ bản đồ + nam đồng nghiệp trong cùng phòng họp cho ảnh kế tiếp."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-12-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "bf84e42761afb318370d03ea8036cb5f884a870e7d48f27fa5e82e12a61a79c2"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-12-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "3efb13fdba999948789495acb8ce8f3b01182a5147c5bfa3cab61dadd3d58e04"
+        }
       }
     },
     {
@@ -545,6 +713,20 @@
         ],
         "differentFrom": "Cùng suit family/concept006, khác ở tay tựa lan can/chân bắt chéo và cách cầm mũ; không coi riêng tư thế là outfit khác.",
         "doNotRepeat": "Tránh thêm biến thể suit cam–ivory cầm mũ tựa lan can hangar;007 trong gallery hiện tại không còn là suit cam."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-13-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "c40544c244548c4c99a3d9068a36feded8e91ddfc03ce861f01e3ba8d58db5c1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-13-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "4d47e38e7ba724524440a584cae71f9da0d14a50f8814c02c2e6f989eb38a0d1"
+        }
       }
     },
     {
@@ -584,6 +766,20 @@
         ],
         "differentFrom": "Cùng form uniform váy ngắn/tất/boots nhưng009 có bảng màu tím, dây nghi lễ/tà dài và động tác chào,002 trắng giữ hồ sơ.",
         "doNotRepeat": "Tránh lặp salute trong sảnh banner với uniform tím/tà dài chỉ bằng thêm huy hiệu."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-14-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "2c9ebe8981287f648482998eaa9c18f54a64777ade38dec0e1837acebeb9fce8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-14-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "69b1703ebdd21af2fe8164db449294b7c2354a6a2f7741ff0a048297d4cf54bb"
+        }
       }
     },
     {
@@ -623,6 +819,20 @@
         ],
         "differentFrom": "Cùng nhóm flight/training nhưng010 là crop top/váy đen và buồng mô phỏng,014 pilot váy slate/coral cầm mũ ở hangar,006 suit liền thân.",
         "doNotRepeat": "Tránh lặp outfit kỹ thuật đen crop top/váy, tay chạm tai và vòng simulator khi cần silhouette mới."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-15-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "56c092f8cb5345f0d8d6dab82a61b75fa12d7e7b0d87096724d97b4b3370c540"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-15-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "27edac97bb5a038782181175d7c22e0588f30e488dd14f559528daad81e26f95"
+        }
       }
     },
     {
@@ -662,6 +872,20 @@
         ],
         "differentFrom": "Khác các streetwear bằng coat camel dài/khăn/quần tất mùa lạnh và tuyết, không phải jacket trễ vai phố mưa.",
         "doNotRepeat": "Tránh lặp camel coat + burgundy knit mini + khăn sọc đứng phố tuyết với tay chỉnh khăn."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-16-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8d910ad0d6fd5ed22a01c997a1b18b3637da7b971466f307ec082a46e52dbf49"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-16-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "baa4436ef23f7d53fd0ebc6b22d77f243ace711cf2713517d27c23f8cf9c85f4"
+        }
       }
     },
     {
@@ -701,6 +925,20 @@
         ],
         "differentFrom": "Cùng family evening004 nhưng emerald, ngồi bắt chéo chân/tay dưới cằm, ly trên bàn;020 là bikini/cabana/dừa, không cùng outfit.",
         "doNotRepeat": "Tránh thêm emerald corset gown xẻ cao ngồi bắt chéo chân trong orbital lounge, tay dưới cằm."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-17-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "70c0998a231c1f066c619fb2474089f87720aed55682459de62fe869a7c799c5"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-17-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "abf288240a8fa0d8125e71a3dc0353db5947a7997716f6f41c7ac03b9471335a"
+        }
       }
     },
     {
@@ -740,6 +978,20 @@
         ],
         "differentFrom": "Cùng họ jacket trễ vai streetwear003 nhưng vàng/denim và góc quay lưng khi đi chợ;003 đứng trước cầm ly.",
         "doNotRepeat": "Tránh lặp jacket vàng trễ vai/váy denim/tất đùi đi chợ ngoảnh đầu chỉ bằng đổi quầy hàng."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-18-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "8f9a6f4bc461c13386b36348c3778d44d2ad3b2846b6a6ad66a64898d4e8d13c"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-18-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "54c1662adbbb3bd5af71449a17890878fb1af0b6c93af32665b03ba18eec1f1e"
+        }
       }
     },
     {
@@ -780,6 +1032,20 @@
         ],
         "differentFrom": "Lặp rõ pose giữ mũ/chạm tai và hangar006; khác ở uniform váy ngắn/tất đùi/slate–coral so với suit liền cam.",
         "doNotRepeat": "Không tạo tiếp pilot giữ mũ/chạm tóc trước máy bay chỉ đổi màu; phải đổi chức năng/tay chân/góc và cấu trúc trang phục."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-19-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f52a3f00028a26918d48420f918def78e1fdeec431f462a3cda8d8f518a56e11"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-19-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "5a1ed88df1297b097584c27faa12a6343917c9a56f9e5831dcdfa8d4d6dac49d"
+        }
       }
     },
     {
@@ -820,6 +1086,20 @@
         ],
         "differentFrom": "Cùng street fashion jacket/váy/tất, nhưng đỏ–đen/coat dài ở ban công mưa đêm;003 navy–trắng cầm ly phố hoàng hôn,013 vàng đi chợ,011 winter camel.",
         "doNotRepeat": "Tránh lặp đỏ–đen corset mini/coat tựa lan can chạm tóc, phố neon mưa đêm chỉ đổi tòa nhà."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-20-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "84d0e29a63f54ea9882035d7db410d61e8e161b94400e1bd3ef76e274e4f4fb6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-20-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d48911b400501b24b5cbb3f49aaf485524554ff0b03e95bc7803d776924e795b"
+        }
       }
     },
     {
@@ -863,6 +1143,20 @@
         ],
         "differentFrom": "Hoạt động biển đầu tiên của Aria, khác nhóm hangar/công sở/tennis; có hành động nhặt vỏ sò thay tạo dáng nhìn camera.",
         "doNotRepeat": "Không lặp bikini cobalt-trắng + cúi nhặt sò + tóc buộc thấp + mép nước cho các slot017–020; đổi hoạt động/pose/palette."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-21-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "40f03eeaae31977ef2c4ab757338f998f5b7e0acf69e0c249e75958ff70991fd"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-21-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "cd2964872d3fcb6d11f0d4eb230913182fac9bb6f5161599dd3a3266d30c6497"
+        }
       }
     },
     {
@@ -906,6 +1200,20 @@
         ],
         "differentFrom": "Khác016 ở hoạt động bóng chuyền, đồ thể thao cam–navy và tóc buộc cao; khác tennis001 ở sân cát, chân trần, bóng chuyền và không có vợt.",
         "doNotRepeat": "Không lặp tư thế gối khuỵu/đỡ bóng hai tay với đồ bơi cam–navy cho018–020; đổi hoạt động và phương tiện."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-22-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "36e19a5e74de933c9ffdaa2d8d2a188c3ec22ae25891c4eeecce67e3761ae0f1"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-22-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "a7e501c664bfb72bc236a3c5a4dcac621e8dd7768943738c2ce323c5e07cba53"
+        }
       }
     },
     {
@@ -949,6 +1257,20 @@
         ],
         "differentFrom": "Khác016 nhặt vỏ sò và017 bóng chuyền: chuyển sang hồ resort, bikini teal–ivory, tóc buông, dáng nghỉ cạnh thành hồ.",
         "doNotRepeat": "019–020 đổi hoạt động, trang phục và góc máy; tránh lặp bikini teal–ivory, tay chạm tóc và tay tựa hồ."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-23-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "feac2ec93cce74c7059102362a6e14aea0c7b38d9db9f9eb2aa0c9d967137b2d"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-23-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "2673d88183ad3bc76775632dff6b8a4203e699a397ae527ba56b9bfe5b9036a4"
+        }
       }
     },
     {
@@ -992,6 +1314,20 @@
         ],
         "differentFrom": "Khác016 nhặt vỏ sò và018 bikini bể bơi: váy liền ivory, sandal, chụp cảnh vịnh từ cầu gỗ. Bản sơ mi/short019 trước đó chưa duyệt, không phải tài sản approved.",
         "doNotRepeat": "020 đổi màu outfit, động tác và bối cảnh; tránh lặp váy ivory, hai tay nâng máy ảnh và cầu gỗ."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-24-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5dcfa337d41d8ae140a587a2391e0a62655d73df45f09182359b1cda4bc5d37e"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-24-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "872ab98d20ea0514a877fe3e4dfe3e718f334b89e96817ae7e06b27e47f3928a"
+        }
       }
     },
     {
@@ -1035,6 +1371,20 @@
         ],
         "differentFrom": "Khác018 bikini teal tại hồ bằng coral–ivory, tư thế ngồi và nước dừa ở bãi biển hoàng hôn; khác019 váy ivory đứng chụp ảnh. Bản váy coral020 trước đó chưa được chốt, không tính approved.",
         "doNotRepeat": "Ảnh sau tránh lặp bikini coral–ivory, ngồi ghế mây và dừa/cabana; nếu tiếp biển, đổi hoạt động sang tương tác sóng hoặc đi dạo."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-25-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "12e25df7ab6581d3364fab4e5b29d410c3bae8e5d7dc8e912acdc4bd83168cb8"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-25-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "b2ec30c675008983f2e706f3f8ade35d13905fa2df9fb81b47771c4043bcbae9"
+        }
       }
     },
     {
@@ -1078,6 +1428,20 @@
         ],
         "differentFrom": "Khác018 đứng cạnh hồ và020 ngồi ghế uống dừa: đi qua sóng biển, cử động chân/tay rõ, bikini navy–trắng và ánh sáng ban ngày.",
         "doNotRepeat": "User yêu cầu022 chuyển sang lĩnh vực khác; tránh tiếp tục chuỗi bikini/biển hoặc lặp bước chân trong sóng."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-26-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "450be4d588e733eaadb827df0c5ee188bd38656f04c7b60c30e2a695f14540b9"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-26-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "516b850335d05441295d0579a6c497111014bcac60e1f5a894a805ddbb29d2a6"
+        }
       }
     },
     {
@@ -1121,6 +1485,20 @@
         ],
         "differentFrom": "Khác019 váy ivory chụp ảnh và020 ngồi ghế biển: váy lavender có tay, giày kín, chơi piano trong phòng tập đô thị; đổi lĩnh vực theo yêu cầu user.",
         "doNotRepeat": "023 đổi hoạt động/trang phục sang làm bánh hoặc lĩnh vực khác; tránh tiếp tục váy lavender, piano và dáng ngồi tương tự."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-27-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "07c5d8f0434bcfb881d09cbebac71a05eb9d25681ed0d7316f6bb251e77f43be"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-27-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d9b0f89bb543aeb2309dc7e0e647054b114bada9f8b67029e609cfd609e2e3ba"
+        }
       }
     },
     {
@@ -1165,6 +1543,20 @@
         ],
         "differentFrom": "Khác007 blouse/váy công sở bằng tạp dề và thao tác làm bánh; khác019 váy liền du lịch; khác022 piano ở tư thế đứng, tóc buộc thấp và căn bếp.",
         "doNotRepeat": "024 đổi lĩnh vực hội họa, tránh tiếp tục blouse ivory với váy navy hoặc tạp dề sage và cảnh bếp."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-28-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "f9954627cb731166e0962a7a6d22ccd99e1f13d016654dc6a15c422fa619cd30"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-28-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "c0ebd882da79e7ceba1204facb0e1be117c5b4f891c327be8634fece25fe8fd8"
+        }
       }
     },
     {
@@ -1208,6 +1600,20 @@
         ],
         "differentFrom": "Khác023 blouse và tạp dề sage/làm bánh bằng knit cream, váy terracotta và boots, thao tác vẽ; khác022 piano ở tư thế đứng, đạo cụ và màu sắc.",
         "doNotRepeat": "025 chuyển sang chăm cây/nhà kính, tránh tiếp tục knit cream với váy terracotta hoặc bảng màu/cọ."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-29-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "5f3d924e1a8a09e5cc39c4a7ecc190b3d07223eaac8b7a5fc37ff623a8efc7a6"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-29-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "d45882b24ddf6ab65cdea44f797f1f946bd14406147450549d1d8cb1c85b5f9d"
+        }
       }
     },
     {
@@ -1251,6 +1657,20 @@
         ],
         "differentFrom": "Khác023 bắt kem trong bếp và024 cọ/bảng màu: tưới cây trong nhà kính, polo mint/skort trắng/sneaker, đạo cụ bình tưới và tương tác lá.",
         "doNotRepeat": "Batch03 đã đủ10 ảnh; chưa render batch mới nếu chưa được giao. Khi mở scope mới tránh lặp polo mint/skort trắng và tưới cây."
+      },
+      "thumbnails": {
+        "card": {
+          "cdnPath": "assets/thumbs/aria/aria-30-card.webp",
+          "width": 300,
+          "height": 400,
+          "sha256": "a39ae4038d8a964fccd669dc067df43ca848fc95b3139800d6ee1bfb51b69bfe"
+        },
+        "square": {
+          "cdnPath": "assets/thumbs/aria/aria-30-square.webp",
+          "width": 192,
+          "height": 192,
+          "sha256": "aee7eaf4b548c6fa2ab3e8273197e19fa7045f9a4132774b0a714b0f062dea98"
+        }
       }
     }
   ]
