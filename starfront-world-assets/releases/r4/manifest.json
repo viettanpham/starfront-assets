@@ -37,5 +37,17 @@
     "Story artwork refs not yet verified; no broken image allowed",
     "Assets MUST be verified against source SHA256 before cdnStatus=VERIFIED",
     "2026-11-13: All 297 pilot WebPs present in staging; 134 imported objects matched source ZIP Git blob SHA1 and source SHA256 audit; Story and external CDN HTTP release gates still pending."
-  ]
+  ],
+  "thumbnails": {
+    "card": {
+      "width": 300,
+      "height": 400
+    },
+    "square": {
+      "width": 192,
+      "height": 192
+    },
+    "field": "images[].thumbnails",
+    "optional": true
+  }
 }
