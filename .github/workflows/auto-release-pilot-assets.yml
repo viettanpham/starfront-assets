@@ -9,7 +9,7 @@ name: Auto release pilot assets (dream_ace_v2)
 on:
   push:
     branches:
-      - release/r4-pilot-v2-staging-20261112
+      - release/v4-dream-ace-v2
     paths:
       - 'starfront-world-assets/incoming/**'
   workflow_dispatch:
