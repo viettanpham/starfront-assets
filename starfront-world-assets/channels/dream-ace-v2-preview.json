@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "starfront-content-channel-v2",
+  "channel": "dream-ace-v2-preview",
+  "history": [
+    {
+      "releaseTag": "v4.0-assets-r4",
+      "releaseCommitSha": "816585651f1f06f1cafeefc6a4809ab1f52f3484",
+      "releaseRoot": "starfront-world-assets/releases/r4",
+      "date": "2026-11-13",
+      "note": "R4 gốc: 12 pilot, 297 ảnh, truyện Valentine 5 chương (chưa có ảnh nhỏ)",
+      "counts": {
+        "pilots": 12,
+        "storyChapters": 5,
+        "physicallyVerifiedGalleryArtwork": 297
+      },
+      "releaseBaseUrl": "https://cdn.jsdelivr.net/gh/viettanpham/starfront-assets@816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/",
+      "releaseManifestUrl": "https://cdn.jsdelivr.net/gh/viettanpham/starfront-assets@816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/manifest.json",
+      "rawReleaseBaseUrl": "https://raw.githubusercontent.com/viettanpham/starfront-assets/816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/",
+      "rawReleaseManifestUrl": "https://raw.githubusercontent.com/viettanpham/starfront-assets/816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/manifest.json"
+    }
+  ],
+  "releaseTag": "v4.0-assets-r4",
+  "releaseCommitSha": "816585651f1f06f1cafeefc6a4809ab1f52f3484",
+  "releaseRoot": "starfront-world-assets/releases/r4",
+  "releaseBaseUrl": "https://cdn.jsdelivr.net/gh/viettanpham/starfront-assets@816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/",
+  "releaseManifestUrl": "https://cdn.jsdelivr.net/gh/viettanpham/starfront-assets@816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/manifest.json",
+  "rawReleaseBaseUrl": "https://raw.githubusercontent.com/viettanpham/starfront-assets/816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/",
+  "rawReleaseManifestUrl": "https://raw.githubusercontent.com/viettanpham/starfront-assets/816585651f1f06f1cafeefc6a4809ab1f52f3484/starfront-world-assets/releases/r4/manifest.json",
+  "updatedAt": "2026-12-01"
+}
